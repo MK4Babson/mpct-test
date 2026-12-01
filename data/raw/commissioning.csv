@@ -1,0 +1,121 @@
+project_id,system,level,planned_tests,complete,failed_retest
+WTX-A1,Electrical,L1 factory tests,220,202,11
+WTX-A1,Electrical,L2 delivered and installed,220,201,13
+WTX-A1,Electrical,L3 pre-functional,220,199,10
+WTX-A1,Electrical,L4 functional,220,193,6
+WTX-A1,Electrical,L5 integrated systems test,220,176,10
+WTX-A1,Mechanical,L1 factory tests,180,166,6
+WTX-A1,Mechanical,L2 delivered and installed,180,165,9
+WTX-A1,Mechanical,L3 pre-functional,180,162,7
+WTX-A1,Mechanical,L4 functional,180,158,9
+WTX-A1,Mechanical,L5 integrated systems test,180,144,11
+WTX-A1,Controls (BMS/EPMS),L1 factory tests,140,129,10
+WTX-A1,Controls (BMS/EPMS),L2 delivered and installed,140,128,3
+WTX-A1,Controls (BMS/EPMS),L3 pre-functional,140,126,3
+WTX-A1,Controls (BMS/EPMS),L4 functional,140,123,4
+WTX-A1,Controls (BMS/EPMS),L5 integrated systems test,140,112,7
+WTX-A1,Fire and life safety,L1 factory tests,60,55,1
+WTX-A1,Fire and life safety,L2 delivered and installed,60,55,4
+WTX-A1,Fire and life safety,L3 pre-functional,60,54,3
+WTX-A1,Fire and life safety,L4 functional,60,53,2
+WTX-A1,Fire and life safety,L5 integrated systems test,60,48,1
+WTX-A2,Electrical,L1 factory tests,220,198,5
+WTX-A2,Electrical,L2 delivered and installed,220,197,13
+WTX-A2,Electrical,L3 pre-functional,220,193,7
+WTX-A2,Electrical,L4 functional,220,186,7
+WTX-A2,Electrical,L5 integrated systems test,220,165,6
+WTX-A2,Mechanical,L1 factory tests,180,162,4
+WTX-A2,Mechanical,L2 delivered and installed,180,161,8
+WTX-A2,Mechanical,L3 pre-functional,180,158,4
+WTX-A2,Mechanical,L4 functional,180,152,8
+WTX-A2,Mechanical,L5 integrated systems test,180,135,5
+WTX-A2,Controls (BMS/EPMS),L1 factory tests,140,126,3
+WTX-A2,Controls (BMS/EPMS),L2 delivered and installed,140,125,3
+WTX-A2,Controls (BMS/EPMS),L3 pre-functional,140,123,3
+WTX-A2,Controls (BMS/EPMS),L4 functional,140,118,7
+WTX-A2,Controls (BMS/EPMS),L5 integrated systems test,140,105,4
+WTX-A2,Fire and life safety,L1 factory tests,60,54,2
+WTX-A2,Fire and life safety,L2 delivered and installed,60,54,1
+WTX-A2,Fire and life safety,L3 pre-functional,60,53,3
+WTX-A2,Fire and life safety,L4 functional,60,51,3
+WTX-A2,Fire and life safety,L5 integrated systems test,60,45,1
+WTX-B1,Electrical,L1 factory tests,220,176,9
+WTX-B1,Electrical,L2 delivered and installed,220,174,8
+WTX-B1,Electrical,L3 pre-functional,220,166,10
+WTX-B1,Electrical,L4 functional,220,152,8
+WTX-B1,Electrical,L5 integrated systems test,220,110,3
+WTX-B1,Mechanical,L1 factory tests,180,144,6
+WTX-B1,Mechanical,L2 delivered and installed,180,142,10
+WTX-B1,Mechanical,L3 pre-functional,180,136,4
+WTX-B1,Mechanical,L4 functional,180,125,3
+WTX-B1,Mechanical,L5 integrated systems test,180,90,7
+WTX-B1,Controls (BMS/EPMS),L1 factory tests,140,112,7
+WTX-B1,Controls (BMS/EPMS),L2 delivered and installed,140,111,5
+WTX-B1,Controls (BMS/EPMS),L3 pre-functional,140,106,4
+WTX-B1,Controls (BMS/EPMS),L4 functional,140,97,3
+WTX-B1,Controls (BMS/EPMS),L5 integrated systems test,140,70,3
+WTX-B1,Fire and life safety,L1 factory tests,60,48,3
+WTX-B1,Fire and life safety,L2 delivered and installed,60,47,2
+WTX-B1,Fire and life safety,L3 pre-functional,60,45,4
+WTX-B1,Fire and life safety,L4 functional,60,42,3
+WTX-B1,Fire and life safety,L5 integrated systems test,60,30,2
+WTX-B2,Electrical,L1 factory tests,220,121,3
+WTX-B2,Electrical,L2 delivered and installed,220,116,8
+WTX-B2,Electrical,L3 pre-functional,220,99,5
+WTX-B2,Electrical,L4 functional,220,68,4
+WTX-B2,Electrical,L5 integrated systems test,220,0,0
+WTX-B2,Mechanical,L1 factory tests,180,99,3
+WTX-B2,Mechanical,L2 delivered and installed,180,95,6
+WTX-B2,Mechanical,L3 pre-functional,180,81,5
+WTX-B2,Mechanical,L4 functional,180,55,1
+WTX-B2,Mechanical,L5 integrated systems test,180,0,0
+WTX-B2,Controls (BMS/EPMS),L1 factory tests,140,77,3
+WTX-B2,Controls (BMS/EPMS),L2 delivered and installed,140,74,4
+WTX-B2,Controls (BMS/EPMS),L3 pre-functional,140,63,3
+WTX-B2,Controls (BMS/EPMS),L4 functional,140,43,1
+WTX-B2,Controls (BMS/EPMS),L5 integrated systems test,140,0,0
+WTX-B2,Fire and life safety,L1 factory tests,60,33,1
+WTX-B2,Fire and life safety,L2 delivered and installed,60,32,2
+WTX-B2,Fire and life safety,L3 pre-functional,60,27,1
+WTX-B2,Fire and life safety,L4 functional,60,18,1
+WTX-B2,Fire and life safety,L5 integrated systems test,60,0,0
+WTX-C1,Electrical,L1 factory tests,220,77,2
+WTX-C1,Electrical,L2 delivered and installed,220,69,3
+WTX-C1,Electrical,L3 pre-functional,220,23,1
+WTX-C1,Electrical,L4 functional,220,0,0
+WTX-C1,Electrical,L5 integrated systems test,220,0,0
+WTX-C1,Mechanical,L1 factory tests,180,63,3
+WTX-C1,Mechanical,L2 delivered and installed,180,57,3
+WTX-C1,Mechanical,L3 pre-functional,180,37,3
+WTX-C1,Mechanical,L4 functional,180,0,0
+WTX-C1,Mechanical,L5 integrated systems test,180,0,0
+WTX-C1,Controls (BMS/EPMS),L1 factory tests,140,49,2
+WTX-C1,Controls (BMS/EPMS),L2 delivered and installed,140,44,1
+WTX-C1,Controls (BMS/EPMS),L3 pre-functional,140,29,1
+WTX-C1,Controls (BMS/EPMS),L4 functional,140,0,0
+WTX-C1,Controls (BMS/EPMS),L5 integrated systems test,140,0,0
+WTX-C1,Fire and life safety,L1 factory tests,60,21,1
+WTX-C1,Fire and life safety,L2 delivered and installed,60,19,1
+WTX-C1,Fire and life safety,L3 pre-functional,60,12,1
+WTX-C1,Fire and life safety,L4 functional,60,0,0
+WTX-C1,Fire and life safety,L5 integrated systems test,60,0,0
+WTX-C2,Electrical,L1 factory tests,220,22,2
+WTX-C2,Electrical,L2 delivered and installed,220,12,0
+WTX-C2,Electrical,L3 pre-functional,220,0,0
+WTX-C2,Electrical,L4 functional,220,0,0
+WTX-C2,Electrical,L5 integrated systems test,220,0,0
+WTX-C2,Mechanical,L1 factory tests,180,18,1
+WTX-C2,Mechanical,L2 delivered and installed,180,9,0
+WTX-C2,Mechanical,L3 pre-functional,180,0,0
+WTX-C2,Mechanical,L4 functional,180,0,0
+WTX-C2,Mechanical,L5 integrated systems test,180,0,0
+WTX-C2,Controls (BMS/EPMS),L1 factory tests,140,14,1
+WTX-C2,Controls (BMS/EPMS),L2 delivered and installed,140,7,0
+WTX-C2,Controls (BMS/EPMS),L3 pre-functional,140,0,0
+WTX-C2,Controls (BMS/EPMS),L4 functional,140,0,0
+WTX-C2,Controls (BMS/EPMS),L5 integrated systems test,140,0,0
+WTX-C2,Fire and life safety,L1 factory tests,60,6,0
+WTX-C2,Fire and life safety,L2 delivered and installed,60,3,0
+WTX-C2,Fire and life safety,L3 pre-functional,60,0,0
+WTX-C2,Fire and life safety,L4 functional,60,0,0
+WTX-C2,Fire and life safety,L5 integrated systems test,60,0,0

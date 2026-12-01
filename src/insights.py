@@ -42,6 +42,8 @@ RULE_ACTION = {
 
 def money(x):
     x = float(x or 0)
+    if x < 0:
+        return "−" + money(-x)
     if abs(x) >= 1e6:
         return f"${x / 1e6:,.1f}M"
     if abs(x) >= 1e3:

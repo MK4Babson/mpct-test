@@ -1,0 +1,52 @@
+project_id,rfi_id,from_trade,subject,blocks_task,sent,due,answered
+WTX-A1,RFI-A1-001,Electrical,Conflicting elevations on sheet E-401,A20,2026-04-21,2026-04-28,2026-04-29
+WTX-A1,RFI-A1-002,Mechanical,Missing anchor detail for chiller pad,A26,2026-06-18,2026-06-25,2026-06-21
+WTX-A1,RFI-A1-003,Civil,Cable size differs between schedule and single-line,A20,2026-05-23,2026-05-30,2026-06-05
+WTX-A1,RFI-A1-004,Electrical,Duct size change after design update,A10,2026-02-19,2026-02-26,2026-03-03
+WTX-A1,RFI-A1-005,Mechanical,Grounding detail at transformer pad,A22,2026-04-10,2026-04-17,2026-04-18
+WTX-A1,RFI-A1-006,Civil,Conflicting elevations on sheet E-401,A20,2026-08-10,2026-08-17,2026-08-26
+WTX-A1,RFI-A1-007,Electrical,Missing anchor detail for chiller pad,A14,2026-03-12,2026-03-19,2026-03-31
+WTX-A1,RFI-A1-008,Mechanical,Cable size differs between schedule and single-line,A10,2026-04-23,2026-04-30,2026-05-09
+WTX-A1,RFI-A1-009,Civil,Duct size change after design update,A26,2026-04-25,2026-05-02,2026-05-12
+WTX-A1,RFI-A1-010,Electrical,Grounding detail at transformer pad,A20,2026-06-22,2026-06-29,2026-07-01
+WTX-A1,RFI-A1-011,Mechanical,Conflicting elevations on sheet E-401,A22,2026-07-22,2026-07-29,2026-08-07
+WTX-A2,RFI-A2-001,Electrical,Conflicting elevations on sheet E-401,A23,2026-06-07,2026-06-14,2026-06-11
+WTX-A2,RFI-A2-002,Mechanical,Missing anchor detail for chiller pad,A10,2026-02-26,2026-03-05,2026-03-21
+WTX-A2,RFI-A2-003,Civil,Cable size differs between schedule and single-line,A22,2026-03-06,2026-03-13,2026-03-12
+WTX-A2,RFI-A2-004,Electrical,Duct size change after design update,A26,2026-07-13,2026-07-20,2026-07-22
+WTX-A2,RFI-A2-005,Mechanical,Grounding detail at transformer pad,A14,2026-05-01,2026-05-08,2026-05-13
+WTX-A2,RFI-A2-006,Civil,Conflicting elevations on sheet E-401,A22,2026-06-26,2026-07-03,2026-07-09
+WTX-A2,RFI-A2-007,Electrical,Missing anchor detail for chiller pad,A14,2026-07-18,2026-07-25,2026-07-31
+WTX-A2,RFI-A2-008,Mechanical,Cable size differs between schedule and single-line,A23,2026-04-07,2026-04-14,2026-04-14
+WTX-A2,RFI-A2-009,Civil,Duct size change after design update,A10,2026-07-07,2026-07-14,2026-07-14
+WTX-A2,RFI-A2-010,Electrical,Grounding detail at transformer pad,A26,2026-06-08,2026-06-15,2026-06-24
+WTX-A2,RFI-A2-011,Mechanical,Conflicting elevations on sheet E-401,A22,2026-08-16,2026-08-23,2026-08-20
+WTX-B1,RFI-B1-001,Electrical,Conflicting elevations on sheet E-401,A20,2026-06-17,2026-06-24,2026-07-08
+WTX-B1,RFI-B1-002,Mechanical,Missing anchor detail for chiller pad,A10,2026-04-07,2026-04-14,2026-04-23
+WTX-B1,RFI-B1-003,Civil,Cable size differs between schedule and single-line,A14,2026-06-24,2026-07-01,2026-07-13
+WTX-B1,RFI-B1-004,Electrical,Duct size change after design update,A26,2026-07-27,2026-08-03,2026-08-17
+WTX-B1,RFI-B1-005,Mechanical,Grounding detail at transformer pad,A10,2026-08-14,2026-08-21,2026-08-29
+WTX-B1,RFI-B1-006,Civil,Conflicting elevations on sheet E-401,A20,2026-05-20,2026-05-27,2026-05-25
+WTX-B2,RFI-B2-001,Electrical,Conflicting elevations on sheet E-401,A20,2026-06-17,2026-06-24,2026-07-04
+WTX-B2,RFI-B2-002,Mechanical,Missing anchor detail for chiller pad,A22,2026-08-23,2026-08-30,
+WTX-B2,RFI-B2-003,Civil,Cable size differs between schedule and single-line,A20,2026-06-04,2026-06-11,2026-06-27
+WTX-B2,RFI-B2-004,Electrical,Duct size change after design update,A10,2026-08-22,2026-08-29,
+WTX-B2,RFI-B2-005,Mechanical,Grounding detail at transformer pad,A23,2026-05-12,2026-05-19,2026-06-05
+WTX-B2,RFI-B2-006,Civil,Conflicting elevations on sheet E-401,A10,2026-08-28,2026-09-04,
+WTX-B2,RFI-B2-007,Electrical,Missing anchor detail for chiller pad,A20,2026-07-24,2026-07-31,2026-07-29
+WTX-B2,RFI-B2-008,Mechanical,Cable size differs between schedule and single-line,A10,2026-08-24,2026-08-31,
+WTX-B2,RFI-B2-009,Civil,Duct size change after design update,A22,2026-07-31,2026-08-07,2026-08-21
+WTX-C1,RFI-C1-001,Electrical,Conflicting elevations on sheet E-401,A22,2026-08-14,2026-08-21,2026-08-26
+WTX-C1,RFI-C1-002,Mechanical,Missing anchor detail for chiller pad,A23,2026-08-13,2026-08-20,
+WTX-C1,RFI-C1-003,Civil,Cable size differs between schedule and single-line,A26,2026-08-29,2026-09-05,
+WTX-C1,RFI-C1-004,Electrical,Duct size change after design update,A20,2026-08-29,2026-09-05,
+WTX-C1,RFI-C1-005,Mechanical,Grounding detail at transformer pad,A22,2026-08-15,2026-08-22,
+WTX-C1,RFI-C1-006,Civil,Conflicting elevations on sheet E-401,A14,2026-08-18,2026-08-25,2026-08-27
+WTX-C1,RFI-C1-007,Electrical,Missing anchor detail for chiller pad,A14,2026-06-25,2026-07-02,2026-07-09
+WTX-C2,RFI-C2-001,Electrical,Conflicting elevations on sheet E-401,A22,2026-08-26,2026-09-02,
+WTX-C2,RFI-C2-002,Mechanical,Missing anchor detail for chiller pad,A20,2026-08-12,2026-08-19,2026-08-17
+WTX-C2,RFI-C2-003,Civil,Cable size differs between schedule and single-line,A14,2026-08-23,2026-08-30,
+WTX-C2,RFI-C2-004,Electrical,Duct size change after design update,A23,2026-08-19,2026-08-26,
+WTX-C2,RFI-C2-005,Mechanical,Grounding detail at transformer pad,A10,2026-08-16,2026-08-23,
+WTX-C2,RFI-C2-006,Civil,Conflicting elevations on sheet E-401,A22,2026-08-04,2026-08-11,2026-08-08
+WTX-C2,RFI-C2-007,Electrical,Missing anchor detail for chiller pad,A20,2026-08-17,2026-08-24,

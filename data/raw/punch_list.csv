@@ -1,0 +1,396 @@
+project_id,item_id,trade,priority,description,opened,closed,status
+WTX-A1,P-A1-0001,Fire protection,B,Sprinkler escutcheon missing,2026-07-12,2026-07-14,Closed
+WTX-A1,P-A1-0002,Civil,B,Curb damage at gate,2026-07-09,2026-07-30,Closed
+WTX-A1,P-A1-0003,Civil,B,Curb damage at gate,2026-08-25,,Open
+WTX-A1,P-A1-0004,Mechanical,A,Valve tag missing,2026-07-22,2026-08-05,Closed
+WTX-A1,P-A1-0005,Electrical,B,Missing panel labels,2026-07-22,2026-07-27,Closed
+WTX-A1,P-A1-0006,Fire protection,C,Sprinkler escutcheon missing,2026-08-19,,Open
+WTX-A1,P-A1-0007,Electrical,B,Missing panel labels,2026-08-06,2026-08-21,Closed
+WTX-A1,P-A1-0008,Fire protection,C,Sprinkler escutcheon missing,2026-07-16,2026-08-02,Closed
+WTX-A1,P-A1-0009,Electrical,C,Missing panel labels,2026-08-01,2026-08-10,Closed
+WTX-A1,P-A1-0010,Electrical,C,Missing panel labels,2026-08-23,,Open
+WTX-A1,P-A1-0011,Civil,A,Curb damage at gate,2026-07-09,2026-08-03,Closed
+WTX-A1,P-A1-0012,Architectural,B,Door hardware adjustment,2026-07-18,2026-08-16,Closed
+WTX-A1,P-A1-0013,Mechanical,B,Valve tag missing,2026-08-01,2026-08-05,Closed
+WTX-A1,P-A1-0014,Fire protection,A,Sprinkler escutcheon missing,2026-08-23,2026-08-28,Closed
+WTX-A1,P-A1-0015,Mechanical,B,Valve tag missing,2026-07-25,2026-08-14,Closed
+WTX-A1,P-A1-0016,Electrical,B,Missing panel labels,2026-07-23,2026-08-03,Closed
+WTX-A1,P-A1-0017,Electrical,C,Missing panel labels,2026-08-21,2026-08-29,Closed
+WTX-A1,P-A1-0018,Civil,C,Curb damage at gate,2026-08-03,2026-08-26,Closed
+WTX-A1,P-A1-0019,Architectural,A,Door hardware adjustment,2026-07-09,2026-08-05,Closed
+WTX-A1,P-A1-0020,Electrical,C,Missing panel labels,2026-08-20,,Open
+WTX-A1,P-A1-0021,Architectural,B,Door hardware adjustment,2026-07-15,2026-07-20,Closed
+WTX-A1,P-A1-0022,Mechanical,A,Valve tag missing,2026-07-08,2026-07-30,Closed
+WTX-A1,P-A1-0023,Fire protection,B,Sprinkler escutcheon missing,2026-07-13,2026-08-07,Closed
+WTX-A1,P-A1-0024,Architectural,B,Door hardware adjustment,2026-07-18,2026-07-25,Closed
+WTX-A1,P-A1-0025,Electrical,B,Missing panel labels,2026-08-22,,Open
+WTX-A1,P-A1-0026,Electrical,B,Missing panel labels,2026-08-05,2026-08-30,Closed
+WTX-A1,P-A1-0027,Civil,B,Curb damage at gate,2026-07-22,2026-08-08,Closed
+WTX-A1,P-A1-0028,Architectural,C,Door hardware adjustment,2026-08-04,2026-08-07,Closed
+WTX-A1,P-A1-0029,Electrical,C,Missing panel labels,2026-08-10,2026-08-14,Closed
+WTX-A1,P-A1-0030,Fire protection,C,Sprinkler escutcheon missing,2026-07-06,2026-08-04,Closed
+WTX-A1,P-A1-0031,Electrical,A,Missing panel labels,2026-07-25,2026-08-03,Closed
+WTX-A1,P-A1-0032,Mechanical,B,Valve tag missing,2026-08-25,,Open
+WTX-A1,P-A1-0033,Electrical,B,Missing panel labels,2026-07-28,2026-08-08,Closed
+WTX-A1,P-A1-0034,Civil,B,Curb damage at gate,2026-07-06,2026-07-27,Closed
+WTX-A1,P-A1-0035,Civil,A,Curb damage at gate,2026-08-01,2026-08-06,Closed
+WTX-A1,P-A1-0036,Civil,C,Curb damage at gate,2026-07-19,2026-08-09,Closed
+WTX-A1,P-A1-0037,Electrical,A,Missing panel labels,2026-07-09,2026-07-17,Closed
+WTX-A1,P-A1-0038,Electrical,B,Missing panel labels,2026-08-11,2026-08-16,Closed
+WTX-A1,P-A1-0039,Architectural,B,Door hardware adjustment,2026-07-18,2026-07-24,Closed
+WTX-A1,P-A1-0040,Civil,A,Curb damage at gate,2026-07-31,2026-08-18,Closed
+WTX-A1,P-A1-0041,Mechanical,B,Valve tag missing,2026-08-03,2026-08-28,Closed
+WTX-A1,P-A1-0042,Mechanical,C,Valve tag missing,2026-08-20,2026-08-26,Closed
+WTX-A1,P-A1-0043,Mechanical,B,Valve tag missing,2026-07-18,2026-08-16,Closed
+WTX-A1,P-A1-0044,Electrical,C,Missing panel labels,2026-07-10,2026-07-16,Closed
+WTX-A1,P-A1-0045,Architectural,B,Door hardware adjustment,2026-08-08,2026-08-19,Closed
+WTX-A1,P-A1-0046,Electrical,C,Missing panel labels,2026-07-12,2026-07-24,Closed
+WTX-A1,P-A1-0047,Fire protection,B,Sprinkler escutcheon missing,2026-07-03,2026-07-19,Closed
+WTX-A1,P-A1-0048,Mechanical,A,Valve tag missing,2026-07-12,2026-08-09,Closed
+WTX-A1,P-A1-0049,Mechanical,B,Valve tag missing,2026-08-08,,Open
+WTX-A1,P-A1-0050,Civil,B,Curb damage at gate,2026-07-30,2026-08-23,Closed
+WTX-A1,P-A1-0051,Mechanical,B,Valve tag missing,2026-07-07,2026-07-16,Closed
+WTX-A1,P-A1-0052,Mechanical,B,Valve tag missing,2026-08-24,,Open
+WTX-A1,P-A1-0053,Mechanical,B,Valve tag missing,2026-08-26,,Open
+WTX-A1,P-A1-0054,Architectural,C,Door hardware adjustment,2026-07-15,2026-07-19,Closed
+WTX-A1,P-A1-0055,Mechanical,B,Valve tag missing,2026-08-23,,Open
+WTX-A1,P-A1-0056,Electrical,C,Missing panel labels,2026-08-24,,Open
+WTX-A1,P-A1-0057,Fire protection,C,Sprinkler escutcheon missing,2026-07-04,2026-07-12,Closed
+WTX-A1,P-A1-0058,Architectural,A,Door hardware adjustment,2026-07-25,2026-08-01,Closed
+WTX-A1,P-A1-0059,Mechanical,C,Valve tag missing,2026-07-28,2026-08-02,Closed
+WTX-A1,P-A1-0060,Electrical,C,Missing panel labels,2026-08-27,,Open
+WTX-A1,P-A1-0061,Electrical,B,Missing panel labels,2026-08-21,,Open
+WTX-A1,P-A1-0062,Fire protection,A,Sprinkler escutcheon missing,2026-08-29,,Open
+WTX-A1,P-A1-0063,Mechanical,B,Valve tag missing,2026-08-10,2026-08-18,Closed
+WTX-A1,P-A1-0064,Mechanical,A,Valve tag missing,2026-08-10,,Open
+WTX-A1,P-A1-0065,Electrical,C,Missing panel labels,2026-07-10,2026-07-18,Closed
+WTX-A1,P-A1-0066,Electrical,C,Missing panel labels,2026-08-01,2026-08-17,Closed
+WTX-A1,P-A1-0067,Civil,B,Curb damage at gate,2026-08-02,2026-08-04,Closed
+WTX-A1,P-A1-0068,Fire protection,B,Sprinkler escutcheon missing,2026-08-08,2026-08-31,Closed
+WTX-A1,P-A1-0069,Mechanical,A,Valve tag missing,2026-08-21,,Open
+WTX-A1,P-A1-0070,Fire protection,B,Sprinkler escutcheon missing,2026-08-30,,Open
+WTX-A1,P-A1-0071,Fire protection,A,Sprinkler escutcheon missing,2026-07-24,2026-07-27,Closed
+WTX-A1,P-A1-0072,Fire protection,B,Sprinkler escutcheon missing,2026-07-16,2026-08-05,Closed
+WTX-A1,P-A1-0073,Civil,B,Curb damage at gate,2026-08-17,,Open
+WTX-A1,P-A1-0074,Mechanical,C,Valve tag missing,2026-08-04,2026-08-16,Closed
+WTX-A1,P-A1-0075,Mechanical,C,Valve tag missing,2026-08-02,2026-08-07,Closed
+WTX-A1,P-A1-0076,Architectural,C,Door hardware adjustment,2026-07-13,2026-07-17,Closed
+WTX-A1,P-A1-0077,Fire protection,B,Sprinkler escutcheon missing,2026-08-03,2026-08-16,Closed
+WTX-A1,P-A1-0078,Mechanical,C,Valve tag missing,2026-08-04,2026-08-29,Closed
+WTX-A1,P-A1-0079,Mechanical,B,Valve tag missing,2026-07-22,2026-08-07,Closed
+WTX-A1,P-A1-0080,Fire protection,C,Sprinkler escutcheon missing,2026-08-17,,Open
+WTX-A1,P-A1-0081,Electrical,A,Missing panel labels,2026-08-12,2026-08-23,Closed
+WTX-A1,P-A1-0082,Electrical,B,Missing panel labels,2026-08-19,,Open
+WTX-A1,P-A1-0083,Architectural,B,Door hardware adjustment,2026-07-25,2026-08-16,Closed
+WTX-A1,P-A1-0084,Civil,B,Curb damage at gate,2026-07-27,2026-08-24,Closed
+WTX-A1,P-A1-0085,Mechanical,A,Valve tag missing,2026-08-13,2026-08-29,Closed
+WTX-A1,P-A1-0086,Electrical,A,Missing panel labels,2026-07-10,2026-07-12,Closed
+WTX-A1,P-A1-0087,Fire protection,C,Sprinkler escutcheon missing,2026-07-30,2026-08-15,Closed
+WTX-A1,P-A1-0088,Fire protection,C,Sprinkler escutcheon missing,2026-08-12,2026-08-31,Closed
+WTX-A1,P-A1-0089,Electrical,C,Missing panel labels,2026-08-10,2026-08-20,Closed
+WTX-A1,P-A1-0090,Mechanical,B,Valve tag missing,2026-08-08,2026-08-21,Closed
+WTX-A1,P-A1-0091,Architectural,A,Door hardware adjustment,2026-08-02,2026-08-31,Closed
+WTX-A1,P-A1-0092,Mechanical,B,Valve tag missing,2026-07-13,2026-07-16,Closed
+WTX-A1,P-A1-0093,Architectural,A,Door hardware adjustment,2026-08-11,,Open
+WTX-A1,P-A1-0094,Mechanical,C,Valve tag missing,2026-07-26,2026-08-06,Closed
+WTX-A1,P-A1-0095,Architectural,B,Door hardware adjustment,2026-08-26,,Open
+WTX-A1,P-A1-0096,Electrical,A,Missing panel labels,2026-07-04,2026-07-23,Closed
+WTX-A1,P-A1-0097,Mechanical,B,Valve tag missing,2026-08-17,2026-08-19,Closed
+WTX-A1,P-A1-0098,Architectural,B,Door hardware adjustment,2026-07-15,2026-08-01,Closed
+WTX-A1,P-A1-0099,Mechanical,B,Valve tag missing,2026-08-24,,Open
+WTX-A1,P-A1-0100,Mechanical,B,Valve tag missing,2026-08-29,,Open
+WTX-A1,P-A1-0101,Architectural,B,Door hardware adjustment,2026-07-31,2026-08-13,Closed
+WTX-A1,P-A1-0102,Mechanical,B,Valve tag missing,2026-07-24,2026-08-04,Closed
+WTX-A1,P-A1-0103,Electrical,B,Missing panel labels,2026-07-13,2026-08-07,Closed
+WTX-A1,P-A1-0104,Civil,C,Curb damage at gate,2026-07-28,2026-08-23,Closed
+WTX-A1,P-A1-0105,Electrical,B,Missing panel labels,2026-08-10,2026-08-21,Closed
+WTX-A1,P-A1-0106,Architectural,C,Door hardware adjustment,2026-07-16,2026-07-27,Closed
+WTX-A1,P-A1-0107,Mechanical,C,Valve tag missing,2026-08-10,,Open
+WTX-A1,P-A1-0108,Architectural,B,Door hardware adjustment,2026-07-26,2026-08-02,Closed
+WTX-A1,P-A1-0109,Mechanical,B,Valve tag missing,2026-08-29,,Open
+WTX-A1,P-A1-0110,Electrical,C,Missing panel labels,2026-07-25,2026-07-27,Closed
+WTX-A1,P-A1-0111,Mechanical,B,Valve tag missing,2026-08-20,,Open
+WTX-A1,P-A1-0112,Mechanical,B,Valve tag missing,2026-08-25,,Open
+WTX-A1,P-A1-0113,Electrical,B,Missing panel labels,2026-08-19,2026-08-23,Closed
+WTX-A1,P-A1-0114,Mechanical,C,Valve tag missing,2026-07-21,2026-08-01,Closed
+WTX-A1,P-A1-0115,Architectural,C,Door hardware adjustment,2026-08-02,2026-08-22,Closed
+WTX-A1,P-A1-0116,Mechanical,C,Valve tag missing,2026-07-14,2026-07-16,Closed
+WTX-A1,P-A1-0117,Civil,B,Curb damage at gate,2026-07-03,2026-07-11,Closed
+WTX-A1,P-A1-0118,Electrical,B,Missing panel labels,2026-07-24,2026-08-10,Closed
+WTX-A1,P-A1-0119,Architectural,B,Door hardware adjustment,2026-07-28,2026-08-20,Closed
+WTX-A1,P-A1-0120,Mechanical,A,Valve tag missing,2026-08-23,,Open
+WTX-A1,P-A1-0121,Fire protection,B,Sprinkler escutcheon missing,2026-07-08,2026-08-01,Closed
+WTX-A1,P-A1-0122,Mechanical,A,Valve tag missing,2026-07-19,2026-08-09,Closed
+WTX-A1,P-A1-0123,Fire protection,B,Sprinkler escutcheon missing,2026-08-26,,Open
+WTX-A1,P-A1-0124,Civil,B,Curb damage at gate,2026-08-30,,Open
+WTX-A1,P-A1-0125,Mechanical,C,Valve tag missing,2026-08-09,2026-08-17,Closed
+WTX-A1,P-A1-0126,Architectural,A,Door hardware adjustment,2026-07-10,2026-07-12,Closed
+WTX-A1,P-A1-0127,Civil,A,Curb damage at gate,2026-07-17,2026-08-12,Closed
+WTX-A1,P-A1-0128,Electrical,B,Missing panel labels,2026-08-27,,Open
+WTX-A1,P-A1-0129,Architectural,B,Door hardware adjustment,2026-07-03,2026-07-27,Closed
+WTX-A1,P-A1-0130,Architectural,B,Door hardware adjustment,2026-07-18,2026-08-11,Closed
+WTX-A1,P-A1-0131,Civil,B,Curb damage at gate,2026-07-09,2026-08-05,Closed
+WTX-A1,P-A1-0132,Mechanical,C,Valve tag missing,2026-08-17,2026-08-25,Closed
+WTX-A1,P-A1-0133,Architectural,B,Door hardware adjustment,2026-08-09,2026-08-11,Closed
+WTX-A1,P-A1-0134,Electrical,B,Missing panel labels,2026-07-29,2026-08-07,Closed
+WTX-A1,P-A1-0135,Mechanical,C,Valve tag missing,2026-08-15,2026-08-21,Closed
+WTX-A1,P-A1-0136,Architectural,B,Door hardware adjustment,2026-07-18,2026-08-04,Closed
+WTX-A1,P-A1-0137,Civil,C,Curb damage at gate,2026-07-19,2026-08-06,Closed
+WTX-A1,P-A1-0138,Mechanical,B,Valve tag missing,2026-08-04,2026-08-18,Closed
+WTX-A1,P-A1-0139,Fire protection,C,Sprinkler escutcheon missing,2026-08-14,,Open
+WTX-A1,P-A1-0140,Civil,C,Curb damage at gate,2026-08-16,2026-08-28,Closed
+WTX-A2,P-A2-0001,Electrical,A,Missing panel labels,2026-07-22,2026-07-31,Closed
+WTX-A2,P-A2-0002,Fire protection,C,Sprinkler escutcheon missing,2026-08-30,,Open
+WTX-A2,P-A2-0003,Mechanical,B,Valve tag missing,2026-07-04,2026-07-25,Closed
+WTX-A2,P-A2-0004,Mechanical,A,Valve tag missing,2026-07-08,2026-07-28,Closed
+WTX-A2,P-A2-0005,Civil,B,Curb damage at gate,2026-07-27,2026-08-08,Closed
+WTX-A2,P-A2-0006,Electrical,B,Missing panel labels,2026-07-11,2026-08-08,Closed
+WTX-A2,P-A2-0007,Civil,B,Curb damage at gate,2026-07-30,2026-08-11,Closed
+WTX-A2,P-A2-0008,Mechanical,C,Valve tag missing,2026-08-19,2026-08-24,Closed
+WTX-A2,P-A2-0009,Electrical,B,Missing panel labels,2026-08-20,,Open
+WTX-A2,P-A2-0010,Electrical,B,Missing panel labels,2026-08-08,,Open
+WTX-A2,P-A2-0011,Mechanical,C,Valve tag missing,2026-08-10,2026-08-25,Closed
+WTX-A2,P-A2-0012,Civil,A,Curb damage at gate,2026-07-06,2026-07-22,Closed
+WTX-A2,P-A2-0013,Fire protection,B,Sprinkler escutcheon missing,2026-07-06,2026-07-18,Closed
+WTX-A2,P-A2-0014,Fire protection,A,Sprinkler escutcheon missing,2026-08-29,,Open
+WTX-A2,P-A2-0015,Mechanical,A,Valve tag missing,2026-07-06,2026-08-02,Closed
+WTX-A2,P-A2-0016,Mechanical,C,Valve tag missing,2026-08-24,,Open
+WTX-A2,P-A2-0017,Architectural,C,Door hardware adjustment,2026-07-13,2026-08-09,Closed
+WTX-A2,P-A2-0018,Electrical,B,Missing panel labels,2026-08-23,,Open
+WTX-A2,P-A2-0019,Civil,A,Curb damage at gate,2026-08-08,,Open
+WTX-A2,P-A2-0020,Civil,C,Curb damage at gate,2026-07-21,2026-07-28,Closed
+WTX-A2,P-A2-0021,Architectural,C,Door hardware adjustment,2026-08-08,2026-08-26,Closed
+WTX-A2,P-A2-0022,Mechanical,A,Valve tag missing,2026-08-14,,Open
+WTX-A2,P-A2-0023,Fire protection,B,Sprinkler escutcheon missing,2026-07-24,2026-08-16,Closed
+WTX-A2,P-A2-0024,Electrical,C,Missing panel labels,2026-08-03,2026-08-31,Closed
+WTX-A2,P-A2-0025,Fire protection,B,Sprinkler escutcheon missing,2026-07-07,2026-07-31,Closed
+WTX-A2,P-A2-0026,Electrical,B,Missing panel labels,2026-08-26,,Open
+WTX-A2,P-A2-0027,Civil,B,Curb damage at gate,2026-08-08,2026-08-20,Closed
+WTX-A2,P-A2-0028,Electrical,C,Missing panel labels,2026-07-18,2026-08-13,Closed
+WTX-A2,P-A2-0029,Civil,C,Curb damage at gate,2026-07-28,2026-08-05,Closed
+WTX-A2,P-A2-0030,Civil,C,Curb damage at gate,2026-08-20,,Open
+WTX-A2,P-A2-0031,Electrical,C,Missing panel labels,2026-07-06,2026-07-24,Closed
+WTX-A2,P-A2-0032,Civil,A,Curb damage at gate,2026-07-24,2026-08-06,Closed
+WTX-A2,P-A2-0033,Electrical,C,Missing panel labels,2026-07-17,2026-08-13,Closed
+WTX-A2,P-A2-0034,Fire protection,C,Sprinkler escutcheon missing,2026-07-26,2026-08-10,Closed
+WTX-A2,P-A2-0035,Electrical,C,Missing panel labels,2026-08-13,2026-08-30,Closed
+WTX-A2,P-A2-0036,Electrical,A,Missing panel labels,2026-08-22,,Open
+WTX-A2,P-A2-0037,Fire protection,B,Sprinkler escutcheon missing,2026-07-21,2026-08-10,Closed
+WTX-A2,P-A2-0038,Electrical,B,Missing panel labels,2026-07-17,2026-08-02,Closed
+WTX-A2,P-A2-0039,Mechanical,C,Valve tag missing,2026-07-15,2026-07-20,Closed
+WTX-A2,P-A2-0040,Mechanical,B,Valve tag missing,2026-07-25,2026-08-22,Closed
+WTX-A2,P-A2-0041,Mechanical,B,Valve tag missing,2026-07-07,2026-07-09,Closed
+WTX-A2,P-A2-0042,Electrical,B,Missing panel labels,2026-07-14,2026-08-06,Closed
+WTX-A2,P-A2-0043,Fire protection,B,Sprinkler escutcheon missing,2026-07-12,2026-07-27,Closed
+WTX-A2,P-A2-0044,Architectural,C,Door hardware adjustment,2026-07-07,2026-07-27,Closed
+WTX-A2,P-A2-0045,Fire protection,A,Sprinkler escutcheon missing,2026-08-03,2026-08-13,Closed
+WTX-A2,P-A2-0046,Mechanical,A,Valve tag missing,2026-07-22,2026-08-05,Closed
+WTX-A2,P-A2-0047,Mechanical,B,Valve tag missing,2026-07-07,2026-07-18,Closed
+WTX-A2,P-A2-0048,Electrical,C,Missing panel labels,2026-07-25,2026-07-28,Closed
+WTX-A2,P-A2-0049,Mechanical,B,Valve tag missing,2026-07-15,2026-08-13,Closed
+WTX-A2,P-A2-0050,Architectural,B,Door hardware adjustment,2026-07-21,2026-07-31,Closed
+WTX-A2,P-A2-0051,Fire protection,B,Sprinkler escutcheon missing,2026-07-15,2026-07-19,Closed
+WTX-A2,P-A2-0052,Mechanical,A,Valve tag missing,2026-08-15,2026-08-21,Closed
+WTX-A2,P-A2-0053,Mechanical,C,Valve tag missing,2026-07-21,2026-07-30,Closed
+WTX-A2,P-A2-0054,Mechanical,A,Valve tag missing,2026-07-30,2026-08-07,Closed
+WTX-A2,P-A2-0055,Civil,B,Curb damage at gate,2026-07-12,2026-07-25,Closed
+WTX-A2,P-A2-0056,Architectural,C,Door hardware adjustment,2026-08-19,,Open
+WTX-A2,P-A2-0057,Mechanical,C,Valve tag missing,2026-08-25,,Open
+WTX-A2,P-A2-0058,Mechanical,B,Valve tag missing,2026-07-06,2026-07-18,Closed
+WTX-A2,P-A2-0059,Civil,B,Curb damage at gate,2026-08-14,,Open
+WTX-A2,P-A2-0060,Mechanical,B,Valve tag missing,2026-08-21,,Open
+WTX-A2,P-A2-0061,Mechanical,B,Valve tag missing,2026-08-05,,Open
+WTX-A2,P-A2-0062,Electrical,A,Missing panel labels,2026-08-23,2026-08-30,Closed
+WTX-A2,P-A2-0063,Electrical,B,Missing panel labels,2026-08-16,,Open
+WTX-A2,P-A2-0064,Mechanical,B,Valve tag missing,2026-07-19,2026-08-14,Closed
+WTX-A2,P-A2-0065,Architectural,B,Door hardware adjustment,2026-08-13,,Open
+WTX-A2,P-A2-0066,Civil,C,Curb damage at gate,2026-08-18,2026-08-22,Closed
+WTX-A2,P-A2-0067,Electrical,B,Missing panel labels,2026-08-05,2026-08-29,Closed
+WTX-A2,P-A2-0068,Electrical,C,Missing panel labels,2026-07-20,2026-07-23,Closed
+WTX-A2,P-A2-0069,Electrical,C,Missing panel labels,2026-07-24,2026-08-01,Closed
+WTX-A2,P-A2-0070,Civil,C,Curb damage at gate,2026-07-28,2026-08-13,Closed
+WTX-A2,P-A2-0071,Civil,C,Curb damage at gate,2026-08-07,2026-08-12,Closed
+WTX-A2,P-A2-0072,Civil,B,Curb damage at gate,2026-08-28,,Open
+WTX-A2,P-A2-0073,Electrical,B,Missing panel labels,2026-08-09,2026-08-11,Closed
+WTX-A2,P-A2-0074,Fire protection,C,Sprinkler escutcheon missing,2026-08-06,2026-08-24,Closed
+WTX-A2,P-A2-0075,Civil,C,Curb damage at gate,2026-08-27,,Open
+WTX-A2,P-A2-0076,Fire protection,A,Sprinkler escutcheon missing,2026-07-22,2026-08-17,Closed
+WTX-A2,P-A2-0077,Mechanical,B,Valve tag missing,2026-07-09,2026-07-13,Closed
+WTX-A2,P-A2-0078,Civil,C,Curb damage at gate,2026-08-21,2026-08-24,Closed
+WTX-A2,P-A2-0079,Electrical,B,Missing panel labels,2026-07-30,2026-08-23,Closed
+WTX-A2,P-A2-0080,Mechanical,C,Valve tag missing,2026-07-25,2026-08-02,Closed
+WTX-A2,P-A2-0081,Mechanical,C,Valve tag missing,2026-08-28,,Open
+WTX-A2,P-A2-0082,Mechanical,B,Valve tag missing,2026-07-04,2026-07-28,Closed
+WTX-A2,P-A2-0083,Fire protection,A,Sprinkler escutcheon missing,2026-07-06,2026-07-16,Closed
+WTX-A2,P-A2-0084,Fire protection,B,Sprinkler escutcheon missing,2026-08-10,,Open
+WTX-A2,P-A2-0085,Civil,B,Curb damage at gate,2026-07-08,2026-08-01,Closed
+WTX-A2,P-A2-0086,Architectural,B,Door hardware adjustment,2026-07-27,2026-08-14,Closed
+WTX-A2,P-A2-0087,Electrical,A,Missing panel labels,2026-08-21,2026-08-25,Closed
+WTX-A2,P-A2-0088,Mechanical,B,Valve tag missing,2026-08-03,2026-08-28,Closed
+WTX-A2,P-A2-0089,Electrical,C,Missing panel labels,2026-07-08,2026-07-30,Closed
+WTX-A2,P-A2-0090,Electrical,A,Missing panel labels,2026-08-24,2026-08-26,Closed
+WTX-A2,P-A2-0091,Mechanical,B,Valve tag missing,2026-07-24,2026-08-01,Closed
+WTX-A2,P-A2-0092,Mechanical,B,Valve tag missing,2026-07-30,2026-08-10,Closed
+WTX-A2,P-A2-0093,Mechanical,B,Valve tag missing,2026-07-10,2026-08-03,Closed
+WTX-A2,P-A2-0094,Mechanical,B,Valve tag missing,2026-07-29,2026-08-27,Closed
+WTX-A2,P-A2-0095,Electrical,A,Missing panel labels,2026-07-18,2026-08-15,Closed
+WTX-A2,P-A2-0096,Electrical,B,Missing panel labels,2026-08-19,,Open
+WTX-A2,P-A2-0097,Electrical,B,Missing panel labels,2026-07-04,2026-07-17,Closed
+WTX-A2,P-A2-0098,Mechanical,A,Valve tag missing,2026-07-23,2026-08-13,Closed
+WTX-A2,P-A2-0099,Mechanical,A,Valve tag missing,2026-07-29,2026-08-17,Closed
+WTX-A2,P-A2-0100,Electrical,C,Missing panel labels,2026-07-18,2026-07-22,Closed
+WTX-A2,P-A2-0101,Architectural,C,Door hardware adjustment,2026-08-15,,Open
+WTX-A2,P-A2-0102,Mechanical,C,Valve tag missing,2026-08-15,,Open
+WTX-A2,P-A2-0103,Electrical,B,Missing panel labels,2026-08-19,,Open
+WTX-A2,P-A2-0104,Mechanical,B,Valve tag missing,2026-08-17,,Open
+WTX-A2,P-A2-0105,Electrical,A,Missing panel labels,2026-08-09,2026-08-16,Closed
+WTX-A2,P-A2-0106,Civil,A,Curb damage at gate,2026-07-29,2026-08-09,Closed
+WTX-A2,P-A2-0107,Mechanical,B,Valve tag missing,2026-08-24,,Open
+WTX-A2,P-A2-0108,Fire protection,C,Sprinkler escutcheon missing,2026-08-15,,Open
+WTX-A2,P-A2-0109,Mechanical,A,Valve tag missing,2026-08-19,,Open
+WTX-A2,P-A2-0110,Civil,C,Curb damage at gate,2026-08-25,,Open
+WTX-A2,P-A2-0111,Civil,A,Curb damage at gate,2026-07-03,2026-07-26,Closed
+WTX-A2,P-A2-0112,Mechanical,B,Valve tag missing,2026-08-22,,Open
+WTX-A2,P-A2-0113,Electrical,C,Missing panel labels,2026-08-29,,Open
+WTX-A2,P-A2-0114,Mechanical,A,Valve tag missing,2026-07-11,2026-07-30,Closed
+WTX-A2,P-A2-0115,Mechanical,A,Valve tag missing,2026-08-30,,Open
+WTX-A2,P-A2-0116,Mechanical,B,Valve tag missing,2026-07-18,2026-07-31,Closed
+WTX-A2,P-A2-0117,Architectural,A,Door hardware adjustment,2026-08-08,2026-08-25,Closed
+WTX-A2,P-A2-0118,Mechanical,B,Valve tag missing,2026-07-24,2026-07-30,Closed
+WTX-A2,P-A2-0119,Civil,B,Curb damage at gate,2026-08-25,,Open
+WTX-A2,P-A2-0120,Architectural,A,Door hardware adjustment,2026-07-29,2026-08-16,Closed
+WTX-B1,P-B1-0001,Civil,B,Curb damage at gate,2026-08-10,2026-08-18,Closed
+WTX-B1,P-B1-0002,Fire protection,A,Sprinkler escutcheon missing,2026-07-28,2026-08-08,Closed
+WTX-B1,P-B1-0003,Fire protection,B,Sprinkler escutcheon missing,2026-08-09,,Open
+WTX-B1,P-B1-0004,Fire protection,B,Sprinkler escutcheon missing,2026-08-28,,Open
+WTX-B1,P-B1-0005,Civil,B,Curb damage at gate,2026-07-31,2026-08-20,Closed
+WTX-B1,P-B1-0006,Civil,C,Curb damage at gate,2026-08-12,2026-08-15,Closed
+WTX-B1,P-B1-0007,Mechanical,C,Valve tag missing,2026-07-10,2026-08-02,Closed
+WTX-B1,P-B1-0008,Electrical,C,Missing panel labels,2026-08-23,,Open
+WTX-B1,P-B1-0009,Civil,B,Curb damage at gate,2026-07-20,2026-07-23,Closed
+WTX-B1,P-B1-0010,Electrical,A,Missing panel labels,2026-07-03,2026-07-20,Closed
+WTX-B1,P-B1-0011,Fire protection,A,Sprinkler escutcheon missing,2026-08-30,,Open
+WTX-B1,P-B1-0012,Fire protection,B,Sprinkler escutcheon missing,2026-07-06,2026-07-13,Closed
+WTX-B1,P-B1-0013,Mechanical,A,Valve tag missing,2026-08-12,,Open
+WTX-B1,P-B1-0014,Electrical,B,Missing panel labels,2026-07-19,2026-08-07,Closed
+WTX-B1,P-B1-0015,Architectural,B,Door hardware adjustment,2026-07-26,2026-08-13,Closed
+WTX-B1,P-B1-0016,Mechanical,A,Valve tag missing,2026-08-06,2026-08-13,Closed
+WTX-B1,P-B1-0017,Mechanical,A,Valve tag missing,2026-08-03,2026-08-16,Closed
+WTX-B1,P-B1-0018,Civil,A,Curb damage at gate,2026-07-07,2026-07-16,Closed
+WTX-B1,P-B1-0019,Architectural,C,Door hardware adjustment,2026-08-12,2026-08-14,Closed
+WTX-B1,P-B1-0020,Electrical,B,Missing panel labels,2026-08-27,,Open
+WTX-B1,P-B1-0021,Electrical,A,Missing panel labels,2026-07-23,2026-07-28,Closed
+WTX-B1,P-B1-0022,Mechanical,A,Valve tag missing,2026-07-03,2026-07-17,Closed
+WTX-B1,P-B1-0023,Architectural,B,Door hardware adjustment,2026-08-11,,Open
+WTX-B1,P-B1-0024,Electrical,B,Missing panel labels,2026-07-13,2026-08-02,Closed
+WTX-B1,P-B1-0025,Architectural,C,Door hardware adjustment,2026-08-24,,Open
+WTX-B1,P-B1-0026,Electrical,B,Missing panel labels,2026-07-20,2026-07-30,Closed
+WTX-B1,P-B1-0027,Fire protection,C,Sprinkler escutcheon missing,2026-07-18,2026-08-15,Closed
+WTX-B1,P-B1-0028,Fire protection,A,Sprinkler escutcheon missing,2026-08-22,,Open
+WTX-B1,P-B1-0029,Architectural,A,Door hardware adjustment,2026-07-03,2026-07-25,Closed
+WTX-B1,P-B1-0030,Electrical,C,Missing panel labels,2026-08-29,,Open
+WTX-B1,P-B1-0031,Electrical,C,Missing panel labels,2026-08-25,,Open
+WTX-B1,P-B1-0032,Architectural,C,Door hardware adjustment,2026-07-19,2026-07-26,Closed
+WTX-B1,P-B1-0033,Mechanical,B,Valve tag missing,2026-07-04,2026-07-23,Closed
+WTX-B1,P-B1-0034,Mechanical,B,Valve tag missing,2026-07-25,2026-07-28,Closed
+WTX-B1,P-B1-0035,Electrical,C,Missing panel labels,2026-08-22,,Open
+WTX-B1,P-B1-0036,Architectural,B,Door hardware adjustment,2026-07-16,2026-07-31,Closed
+WTX-B1,P-B1-0037,Mechanical,A,Valve tag missing,2026-08-24,,Open
+WTX-B1,P-B1-0038,Electrical,A,Missing panel labels,2026-08-26,2026-08-28,Closed
+WTX-B1,P-B1-0039,Electrical,B,Missing panel labels,2026-08-11,2026-08-24,Closed
+WTX-B1,P-B1-0040,Fire protection,B,Sprinkler escutcheon missing,2026-07-26,2026-08-01,Closed
+WTX-B1,P-B1-0041,Electrical,A,Missing panel labels,2026-08-05,2026-08-14,Closed
+WTX-B1,P-B1-0042,Mechanical,B,Valve tag missing,2026-08-25,,Open
+WTX-B1,P-B1-0043,Architectural,C,Door hardware adjustment,2026-07-27,2026-08-10,Closed
+WTX-B1,P-B1-0044,Electrical,B,Missing panel labels,2026-07-30,2026-08-11,Closed
+WTX-B1,P-B1-0045,Civil,A,Curb damage at gate,2026-07-11,2026-07-30,Closed
+WTX-B1,P-B1-0046,Architectural,C,Door hardware adjustment,2026-07-04,2026-07-09,Closed
+WTX-B1,P-B1-0047,Mechanical,C,Valve tag missing,2026-08-20,,Open
+WTX-B1,P-B1-0048,Fire protection,A,Sprinkler escutcheon missing,2026-07-24,2026-08-17,Closed
+WTX-B1,P-B1-0049,Electrical,C,Missing panel labels,2026-08-04,2026-08-08,Closed
+WTX-B1,P-B1-0050,Architectural,B,Door hardware adjustment,2026-07-17,2026-08-09,Closed
+WTX-B1,P-B1-0051,Electrical,C,Missing panel labels,2026-07-22,2026-07-29,Closed
+WTX-B1,P-B1-0052,Mechanical,B,Valve tag missing,2026-07-28,2026-08-18,Closed
+WTX-B1,P-B1-0053,Electrical,C,Missing panel labels,2026-08-06,2026-08-21,Closed
+WTX-B1,P-B1-0054,Electrical,C,Missing panel labels,2026-07-26,2026-08-06,Closed
+WTX-B1,P-B1-0055,Electrical,B,Missing panel labels,2026-07-05,2026-07-13,Closed
+WTX-B1,P-B1-0056,Mechanical,C,Valve tag missing,2026-07-17,2026-08-07,Closed
+WTX-B1,P-B1-0057,Mechanical,B,Valve tag missing,2026-08-30,,Open
+WTX-B1,P-B1-0058,Mechanical,C,Valve tag missing,2026-07-20,2026-08-04,Closed
+WTX-B1,P-B1-0059,Civil,B,Curb damage at gate,2026-07-31,2026-08-26,Closed
+WTX-B1,P-B1-0060,Electrical,A,Missing panel labels,2026-08-14,2026-08-27,Closed
+WTX-B1,P-B1-0061,Architectural,B,Door hardware adjustment,2026-07-17,2026-07-29,Closed
+WTX-B1,P-B1-0062,Fire protection,C,Sprinkler escutcheon missing,2026-07-23,2026-08-09,Closed
+WTX-B1,P-B1-0063,Mechanical,B,Valve tag missing,2026-07-09,2026-07-16,Closed
+WTX-B1,P-B1-0064,Architectural,B,Door hardware adjustment,2026-07-17,2026-08-08,Closed
+WTX-B1,P-B1-0065,Electrical,A,Missing panel labels,2026-07-17,2026-07-23,Closed
+WTX-B1,P-B1-0066,Mechanical,B,Valve tag missing,2026-07-27,2026-08-05,Closed
+WTX-B1,P-B1-0067,Fire protection,C,Sprinkler escutcheon missing,2026-08-04,2026-08-29,Closed
+WTX-B1,P-B1-0068,Electrical,B,Missing panel labels,2026-07-08,2026-07-30,Closed
+WTX-B1,P-B1-0069,Mechanical,B,Valve tag missing,2026-07-22,2026-08-10,Closed
+WTX-B1,P-B1-0070,Fire protection,A,Sprinkler escutcheon missing,2026-08-26,,Open
+WTX-B1,P-B1-0071,Electrical,B,Missing panel labels,2026-07-13,2026-08-06,Closed
+WTX-B1,P-B1-0072,Electrical,B,Missing panel labels,2026-07-03,2026-07-28,Closed
+WTX-B1,P-B1-0073,Mechanical,C,Valve tag missing,2026-08-30,,Open
+WTX-B1,P-B1-0074,Mechanical,C,Valve tag missing,2026-08-19,2026-08-24,Closed
+WTX-B1,P-B1-0075,Mechanical,A,Valve tag missing,2026-08-23,2026-08-28,Closed
+WTX-B1,P-B1-0076,Civil,C,Curb damage at gate,2026-07-07,2026-07-09,Closed
+WTX-B1,P-B1-0077,Fire protection,A,Sprinkler escutcheon missing,2026-07-09,2026-07-17,Closed
+WTX-B1,P-B1-0078,Fire protection,C,Sprinkler escutcheon missing,2026-07-30,2026-08-14,Closed
+WTX-B1,P-B1-0079,Electrical,C,Missing panel labels,2026-08-11,,Open
+WTX-B1,P-B1-0080,Electrical,B,Missing panel labels,2026-07-31,2026-08-11,Closed
+WTX-B1,P-B1-0081,Civil,B,Curb damage at gate,2026-07-24,2026-08-01,Closed
+WTX-B1,P-B1-0082,Mechanical,B,Valve tag missing,2026-07-31,2026-08-04,Closed
+WTX-B1,P-B1-0083,Electrical,C,Missing panel labels,2026-08-07,,Open
+WTX-B1,P-B1-0084,Electrical,A,Missing panel labels,2026-07-12,2026-08-05,Closed
+WTX-B1,P-B1-0085,Mechanical,B,Valve tag missing,2026-08-24,,Open
+WTX-B1,P-B1-0086,Electrical,C,Missing panel labels,2026-08-01,2026-08-06,Closed
+WTX-B1,P-B1-0087,Mechanical,A,Valve tag missing,2026-08-04,2026-08-19,Closed
+WTX-B1,P-B1-0088,Architectural,B,Door hardware adjustment,2026-08-28,,Open
+WTX-B1,P-B1-0089,Mechanical,B,Valve tag missing,2026-08-23,,Open
+WTX-B1,P-B1-0090,Electrical,B,Missing panel labels,2026-07-21,2026-07-28,Closed
+WTX-B1,P-B1-0091,Architectural,A,Door hardware adjustment,2026-07-03,2026-07-17,Closed
+WTX-B1,P-B1-0092,Electrical,B,Missing panel labels,2026-08-09,2026-08-13,Closed
+WTX-B1,P-B1-0093,Electrical,A,Missing panel labels,2026-07-19,2026-08-12,Closed
+WTX-B1,P-B1-0094,Mechanical,C,Valve tag missing,2026-08-14,2026-08-19,Closed
+WTX-B1,P-B1-0095,Mechanical,B,Valve tag missing,2026-07-08,2026-07-31,Closed
+WTX-B2,P-B2-0001,Electrical,B,Missing panel labels,2026-07-15,2026-07-24,Closed
+WTX-B2,P-B2-0002,Electrical,B,Missing panel labels,2026-07-05,2026-07-14,Closed
+WTX-B2,P-B2-0003,Mechanical,A,Valve tag missing,2026-07-29,2026-08-07,Closed
+WTX-B2,P-B2-0004,Mechanical,C,Valve tag missing,2026-08-15,2026-08-25,Closed
+WTX-B2,P-B2-0005,Electrical,B,Missing panel labels,2026-08-15,,Open
+WTX-B2,P-B2-0006,Electrical,B,Missing panel labels,2026-07-21,2026-08-19,Closed
+WTX-B2,P-B2-0007,Mechanical,C,Valve tag missing,2026-08-20,,Open
+WTX-B2,P-B2-0008,Civil,C,Curb damage at gate,2026-07-24,2026-08-18,Closed
+WTX-B2,P-B2-0009,Civil,C,Curb damage at gate,2026-08-11,,Open
+WTX-B2,P-B2-0010,Mechanical,B,Valve tag missing,2026-08-27,,Open
+WTX-B2,P-B2-0011,Architectural,C,Door hardware adjustment,2026-07-05,2026-07-13,Closed
+WTX-B2,P-B2-0012,Electrical,B,Missing panel labels,2026-08-03,2026-08-28,Closed
+WTX-B2,P-B2-0013,Electrical,C,Missing panel labels,2026-07-19,2026-08-08,Closed
+WTX-B2,P-B2-0014,Mechanical,C,Valve tag missing,2026-07-26,2026-08-13,Closed
+WTX-B2,P-B2-0015,Electrical,B,Missing panel labels,2026-08-14,2026-08-25,Closed
+WTX-B2,P-B2-0016,Mechanical,B,Valve tag missing,2026-07-25,2026-08-11,Closed
+WTX-B2,P-B2-0017,Electrical,A,Missing panel labels,2026-07-28,2026-08-11,Closed
+WTX-B2,P-B2-0018,Mechanical,B,Valve tag missing,2026-08-15,,Open
+WTX-B2,P-B2-0019,Electrical,B,Missing panel labels,2026-08-20,2026-08-31,Closed
+WTX-B2,P-B2-0020,Architectural,B,Door hardware adjustment,2026-07-22,2026-08-20,Closed
+WTX-B2,P-B2-0021,Mechanical,B,Valve tag missing,2026-07-05,2026-07-28,Closed
+WTX-B2,P-B2-0022,Electrical,A,Missing panel labels,2026-07-05,2026-08-01,Closed
+WTX-B2,P-B2-0023,Mechanical,B,Valve tag missing,2026-08-12,2026-08-15,Closed
+WTX-B2,P-B2-0024,Mechanical,A,Valve tag missing,2026-07-07,2026-07-25,Closed
+WTX-B2,P-B2-0025,Electrical,B,Missing panel labels,2026-08-05,2026-08-25,Closed
+WTX-B2,P-B2-0026,Electrical,C,Missing panel labels,2026-07-30,2026-08-09,Closed
+WTX-B2,P-B2-0027,Electrical,B,Missing panel labels,2026-07-29,2026-08-25,Closed
+WTX-B2,P-B2-0028,Architectural,B,Door hardware adjustment,2026-07-04,2026-07-31,Closed
+WTX-B2,P-B2-0029,Mechanical,B,Valve tag missing,2026-07-19,2026-07-21,Closed
+WTX-B2,P-B2-0030,Fire protection,C,Sprinkler escutcheon missing,2026-08-12,2026-08-22,Closed
+WTX-B2,P-B2-0031,Mechanical,C,Valve tag missing,2026-07-28,2026-07-30,Closed
+WTX-B2,P-B2-0032,Electrical,B,Missing panel labels,2026-07-20,2026-07-23,Closed
+WTX-B2,P-B2-0033,Electrical,B,Missing panel labels,2026-08-07,2026-08-14,Closed
+WTX-B2,P-B2-0034,Electrical,C,Missing panel labels,2026-08-15,,Open
+WTX-B2,P-B2-0035,Mechanical,C,Valve tag missing,2026-07-26,2026-08-01,Closed
+WTX-B2,P-B2-0036,Mechanical,A,Valve tag missing,2026-07-08,2026-07-24,Closed
+WTX-B2,P-B2-0037,Architectural,C,Door hardware adjustment,2026-07-31,2026-08-15,Closed
+WTX-B2,P-B2-0038,Civil,B,Curb damage at gate,2026-07-22,2026-07-26,Closed
+WTX-B2,P-B2-0039,Mechanical,A,Valve tag missing,2026-07-29,2026-08-27,Closed
+WTX-B2,P-B2-0040,Architectural,C,Door hardware adjustment,2026-07-28,2026-08-02,Closed

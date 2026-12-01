@@ -1,0 +1,93 @@
+project_id,clash_id,trade_a,trade_b,description,location,blocks_task,severity,opened,closed,status
+WTX-A1,CL-A1-001,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid C-1",A10,Low,2026-06-10,2026-07-12,Closed
+WTX-A1,CL-A1-002,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall B, grid D-2",A10,High,2026-07-15,2026-08-14,Closed
+WTX-A1,CL-A1-003,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid E-3",A10,Medium,2026-06-16,2026-07-05,Closed
+WTX-A1,CL-A1-004,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall B, grid F-4",A10,Medium,2026-03-22,2026-04-19,Closed
+WTX-A1,CL-A1-005,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid G-5",A22,Medium,2026-04-12,2026-05-03,Closed
+WTX-A1,CL-A1-006,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid H-6",A22,Medium,2026-04-06,2026-04-29,Closed
+WTX-A1,CL-A1-007,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid C-7",A20,High,2026-03-24,2026-04-03,Closed
+WTX-A1,CL-A1-008,Civil,Electrical,Duct bank crosses the storm drain,"Hall B, grid D-8",A04,Medium,2026-07-25,2026-08-26,Closed
+WTX-A1,CL-A1-009,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid E-9",A21,Medium,2026-05-30,2026-06-17,Closed
+WTX-A1,CL-A1-010,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall B, grid F-1",A21,High,2026-05-02,2026-05-10,Closed
+WTX-A1,CL-A1-011,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid G-2",A21,Low,2026-05-08,2026-05-20,Closed
+WTX-A1,CL-A1-012,Electrical,Structural,Busway hanger lands on a beam splice,"Hall B, grid H-3",A12,Low,2026-04-08,2026-04-16,Closed
+WTX-A1,CL-A1-013,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid C-4",A21,High,2026-04-22,2026-05-14,Closed
+WTX-A1,CL-A1-014,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall B, grid D-5",A21,High,2026-08-11,2026-08-21,Closed
+WTX-A2,CL-A2-001,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid C-1",A20,Medium,2026-08-04,2026-08-16,Closed
+WTX-A2,CL-A2-002,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid D-2",A22,Low,2026-05-27,2026-06-14,Closed
+WTX-A2,CL-A2-003,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid E-3",A10,Medium,2026-05-26,2026-06-01,Closed
+WTX-A2,CL-A2-004,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid F-4",A20,Low,2026-03-22,2026-04-07,Closed
+WTX-A2,CL-A2-005,Civil,Electrical,Duct bank crosses the storm drain,"Hall A, grid G-5",A04,Medium,2026-06-15,2026-06-22,Closed
+WTX-A2,CL-A2-006,Civil,Electrical,Duct bank crosses the storm drain,"Hall B, grid H-6",A04,Medium,2026-07-31,2026-08-12,Closed
+WTX-A2,CL-A2-007,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid C-7",A21,Medium,2026-02-26,2026-04-03,Closed
+WTX-A2,CL-A2-008,Civil,Electrical,Duct bank crosses the storm drain,"Hall B, grid D-8",A04,Medium,2026-05-03,2026-05-21,Closed
+WTX-A2,CL-A2-009,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid E-9",A10,Low,2026-08-10,,Open
+WTX-A2,CL-A2-010,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid F-1",A20,Medium,2026-08-20,2026-08-27,Closed
+WTX-A2,CL-A2-011,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid G-2",A20,High,2026-05-11,2026-05-16,Closed
+WTX-A2,CL-A2-012,Electrical,Structural,Busway hanger lands on a beam splice,"Hall B, grid H-3",A12,High,2026-07-23,2026-08-18,Closed
+WTX-A2,CL-A2-013,Civil,Electrical,Duct bank crosses the storm drain,"Hall A, grid C-4",A04,Low,2026-08-05,2026-08-20,Closed
+WTX-A2,CL-A2-014,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid D-5",A22,Low,2026-06-01,2026-06-17,Closed
+WTX-A2,CL-A2-015,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid E-6",A10,High,2026-02-11,2026-03-20,Closed
+WTX-B1,CL-B1-001,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid C-1",A22,High,2026-05-10,2026-06-07,Closed
+WTX-B1,CL-B1-002,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid D-2",A22,Medium,2026-06-15,2026-06-24,Closed
+WTX-B1,CL-B1-003,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid E-3",A21,Medium,2026-08-28,,Open
+WTX-B1,CL-B1-004,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid F-4",A22,Low,2026-08-28,,Open
+WTX-B1,CL-B1-005,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid G-5",A21,Low,2026-06-08,2026-07-02,Closed
+WTX-B1,CL-B1-006,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall B, grid H-6",A21,Medium,2026-03-09,2026-04-01,Closed
+WTX-B1,CL-B1-007,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid C-7",A22,Medium,2026-08-28,,Open
+WTX-B1,CL-B1-008,Electrical,Structural,Busway hanger lands on a beam splice,"Hall B, grid D-8",A12,Medium,2026-04-19,2026-05-17,Closed
+WTX-B1,CL-B1-009,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid E-9",A10,Low,2026-04-04,2026-04-22,Closed
+WTX-B1,CL-B1-010,Electrical,Structural,Busway hanger lands on a beam splice,"Hall B, grid F-1",A12,Low,2026-05-31,2026-06-28,Closed
+WTX-B1,CL-B1-011,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid G-2",A22,Low,2026-07-21,2026-08-25,Closed
+WTX-B1,CL-B1-012,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid H-3",A22,High,2026-08-11,,Open
+WTX-B1,CL-B1-013,Civil,Electrical,Duct bank crosses the storm drain,"Hall A, grid C-4",A04,Low,2026-08-28,,Open
+WTX-B1,CL-B1-014,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid D-5",A22,High,2026-06-15,2026-07-19,Closed
+WTX-B1,CL-B1-015,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid E-6",A22,High,2026-04-15,2026-05-03,Closed
+WTX-B1,CL-B1-016,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid F-7",A22,Low,2026-08-28,,Open
+WTX-B1,CL-B1-017,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid G-8",A10,Low,2026-03-13,2026-04-20,Closed
+WTX-B2,CL-B2-001,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid C-1",A10,Low,2026-07-04,2026-08-08,Closed
+WTX-B2,CL-B2-002,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid D-2",A22,Low,2026-07-31,,Open
+WTX-B2,CL-B2-003,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid E-3",A22,Low,2026-06-03,2026-06-10,Closed
+WTX-B2,CL-B2-004,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid F-4",A22,High,2026-06-13,2026-07-01,Closed
+WTX-B2,CL-B2-005,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid G-5",A10,High,2026-07-31,2026-08-20,Closed
+WTX-B2,CL-B2-006,Civil,Electrical,Duct bank crosses the storm drain,"Hall B, grid H-6",A04,High,2026-05-15,2026-06-03,Closed
+WTX-B2,CL-B2-007,Electrical,Structural,Busway hanger lands on a beam splice,"Hall A, grid C-7",A12,High,2026-04-27,2026-06-05,Closed
+WTX-B2,CL-B2-008,Mechanical,Structural,Duct main hits a roof beam,"Hall B, grid D-8",A22,Low,2026-08-24,,Open
+WTX-B2,CL-B2-009,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid E-9",A21,High,2026-08-24,,Open
+WTX-B2,CL-B2-010,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid F-1",A20,Medium,2026-08-28,,Open
+WTX-B2,CL-B2-011,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid G-2",A10,Low,2026-07-01,2026-07-31,Closed
+WTX-B2,CL-B2-012,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall B, grid H-3",A21,High,2026-08-14,,Open
+WTX-C1,CL-C1-001,Civil,Electrical,Duct bank crosses the storm drain,"Hall A, grid C-1",A04,Low,2026-07-29,2026-08-06,Closed
+WTX-C1,CL-C1-002,Civil,Electrical,Duct bank crosses the storm drain,"Hall B, grid D-2",A04,High,2026-06-02,2026-06-25,Closed
+WTX-C1,CL-C1-003,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid E-3",A22,Low,2026-07-02,2026-07-19,Closed
+WTX-C1,CL-C1-004,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid F-4",A20,High,2026-07-27,,Open
+WTX-C1,CL-C1-005,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall A, grid G-5",A21,High,2026-05-08,2026-05-16,Closed
+WTX-C1,CL-C1-006,Electrical,Structural,Busway hanger lands on a beam splice,"Hall B, grid H-6",A12,High,2026-08-28,,Open
+WTX-C1,CL-C1-007,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid C-7",A20,High,2026-08-28,,Open
+WTX-C1,CL-C1-008,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid D-8",A20,Low,2026-07-13,2026-07-25,Closed
+WTX-C1,CL-C1-009,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid E-9",A20,High,2026-08-08,,Open
+WTX-C1,CL-C1-010,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall B, grid F-1",A21,Medium,2026-08-28,,Open
+WTX-C2,CL-C2-001,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid C-1",A10,Medium,2026-08-28,,Open
+WTX-C2,CL-C2-002,Civil,Electrical,Duct bank crosses the storm drain,"Hall B, grid D-2",A04,Medium,2026-07-26,2026-08-23,Closed
+WTX-C2,CL-C2-003,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall A, grid E-3",A10,High,2026-08-28,,Open
+WTX-C2,CL-C2-004,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid F-4",A20,High,2026-07-09,2026-07-28,Closed
+WTX-C2,CL-C2-005,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid G-5",A20,Medium,2026-08-28,,Open
+WTX-C2,CL-C2-006,Mechanical,Mechanical,Coolant pipe and condensate drain at the same elevation,"Hall B, grid H-6",A21,Medium,2026-07-14,2026-07-28,Closed
+WTX-C2,CL-C2-007,Electrical,Structural,Busway hanger lands on a beam splice,"Hall A, grid C-7",A12,Low,2026-06-17,2026-07-07,Closed
+WTX-C2,CL-C2-008,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall B, grid D-8",A20,High,2026-08-05,,Open
+WTX-C2,CL-C2-009,Mechanical,Structural,Duct main hits a roof beam,"Hall A, grid E-9",A22,Low,2026-08-28,,Open
+WTX-C2,CL-C2-010,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall B, grid F-1",A10,Medium,2026-07-16,2026-08-17,Closed
+WTX-C2,CL-C2-011,Electrical,Structural,Busway hanger lands on a beam splice,"Hall A, grid G-2",A12,Medium,2026-07-26,,Open
+WTX-C2,CL-C2-012,Electrical,Mechanical,Cable tray runs through chilled-water pipe route,"Hall B, grid H-3",A10,High,2026-08-28,,Open
+WTX-C2,CL-C2-013,Civil,Electrical,Duct bank crosses the storm drain,"Hall A, grid C-4",A04,Low,2026-08-28,,Open
+WTX-C2,CL-C2-014,Electrical,Structural,Busway hanger lands on a beam splice,"Hall B, grid D-5",A12,High,2026-06-08,2026-07-11,Closed
+WTX-C2,CL-C2-015,Mechanical,Electrical,Pipe rack crosses the busway corridor,"Hall A, grid E-6",A20,High,2026-08-28,,Open
+WTX-C1,CL-C1-900,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-2",A20,High,2026-08-10,,Open
+WTX-C1,CL-C1-910,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-3",A20,High,2026-08-10,,Open
+WTX-C1,CL-C1-920,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-4",A20,High,2026-08-10,,Open
+WTX-C1,CL-C1-902,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-2",A22,High,2026-08-10,,Open
+WTX-C1,CL-C1-912,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-3",A22,High,2026-08-10,,Open
+WTX-C1,CL-C1-922,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-4",A22,High,2026-08-10,,Open
+WTX-B2,CL-B2-902,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-2",A12,High,2026-08-10,,Open
+WTX-B2,CL-B2-912,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-3",A12,High,2026-08-10,,Open
+WTX-B2,CL-B2-922,Mechanical,Electrical,Unresolved routing conflict in the next work area,"Hall B, grid E-4",A12,High,2026-08-10,,Open

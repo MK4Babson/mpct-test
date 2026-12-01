@@ -6,13 +6,14 @@ import pandas as pd
 import streamlit as st
 
 import decisions as D
+import field as F
 import payapp as PA
 from insights import RULE_ACTION, RULE_LABEL, money
 from ui.cost_pages import hero, howto
 
-LABELS = {**RULE_LABEL, **PA.LABEL}
+LABELS = {**RULE_LABEL, **PA.LABEL, **F.LABEL}
 STATUS_ICON = {"Detected": "○", "Assigned": "◔", "Investigating": "◑", "Decided": "◕", "Reconciled": "●", "Closed": "✓"}
-ACTIONS = {**RULE_ACTION, **PA.ACTION}
+ACTIONS = {**RULE_ACTION, **PA.ACTION, **F.ACTION}
 
 
 @st.cache_data(show_spinner=False)
@@ -32,10 +33,16 @@ def findings(ctx):
     parts = [ex[["invoice_id", "line_no", "rule", "severity", "detail", "amount_at_risk", "prime_id", "period", "source"]]]
     if pa is not None:
         parts += [PA.checks(ctx.tables, pa), PA.gmp_checks(pa).assign(source="Cost-plus (GMP)")]
+    folder = getattr(ctx, "data_folder", None)
+    fd = F.load(folder) if folder else None
+    if fd is not None:
+        fc = F.checks(ctx.tables, fd)
+        if len(fc):
+            parts.append(fc[["invoice_id", "line_no", "rule", "severity", "detail", "amount_at_risk", "prime_id", "period", "source"]])
     f = pd.concat([p for p in parts if len(p)], ignore_index=True)
     names = ctx.tables["primes"].set_index("prime_id").prime_name.str.replace(" (fictional)", "", regex=False) \
         if "primes" in ctx.tables else pd.Series(dtype=str)
-    f["contractor"] = f.prime_id.map(names).fillna(f.prime_id)
+    f["contractor"] = f.prime_id.map(names).fillna(f.prime_id).fillna("Owner / site team")
     f["amount_at_risk"] = f.amount_at_risk.fillna(0).clip(lower=0)
     return f
 

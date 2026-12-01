@@ -1,0 +1,19 @@
+project_id,utility,provider,unit,needed,secured,queue_position,ready_date,needed_date
+WTX-A1,Power,Permian Electric Coop (fictional),MW,60.0,60.0,33.0,2026-07-27,2026-08-21
+WTX-A1,Water,Llano Estacado Water District (fictional),acre-ft/yr,140.0,140.0,,2026-06-02,2026-06-17
+WTX-A1,Fiber,Caprock Fiber (fictional),Gbps,400.0,400.0,,2026-07-28,2026-08-27
+WTX-A2,Power,Permian Electric Coop (fictional),MW,51.0,51.0,32.0,2026-07-27,2026-08-21
+WTX-A2,Water,Llano Estacado Water District (fictional),acre-ft/yr,119.0,119.0,,2026-06-02,2026-06-17
+WTX-A2,Fiber,Caprock Fiber (fictional),Gbps,400.0,400.0,,2026-07-28,2026-08-27
+WTX-B1,Power,Permian Electric Coop (fictional),MW,69.0,69.0,29.0,2026-08-01,2026-08-26
+WTX-B1,Water,Llano Estacado Water District (fictional),acre-ft/yr,161.0,161.0,,2026-06-14,2026-06-29
+WTX-B1,Fiber,Caprock Fiber (fictional),Gbps,400.0,400.0,,2026-08-01,2026-08-31
+WTX-B2,Power,Permian Electric Coop (fictional),MW,54.0,40.5,36.0,2026-08-31,2026-09-25
+WTX-B2,Water,Llano Estacado Water District (fictional),acre-ft/yr,126.0,126.0,,2026-07-14,2026-07-29
+WTX-B2,Fiber,Caprock Fiber (fictional),Gbps,400.0,400.0,,2026-08-31,2026-09-30
+WTX-C1,Power,Permian Electric Coop (fictional),MW,63.0,63.0,29.0,2026-11-23,2026-09-30
+WTX-C1,Water,Llano Estacado Water District (fictional),acre-ft/yr,147.0,147.0,,2026-07-26,2026-08-10
+WTX-C1,Fiber,Caprock Fiber (fictional),Gbps,400.0,400.0,,2026-09-04,2026-10-04
+WTX-C2,Power,Permian Electric Coop (fictional),MW,48.0,48.0,9.0,2026-12-21,2027-01-15
+WTX-C2,Water,Llano Estacado Water District (fictional),acre-ft/yr,112.0,90.0,,2026-10-20,2026-11-04
+WTX-C2,Fiber,Caprock Fiber (fictional),Gbps,400.0,400.0,,2026-12-22,2027-01-21

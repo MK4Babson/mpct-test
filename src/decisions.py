@@ -214,3 +214,78 @@ def load_demo(program, seed=11):
             act(r.issue_id, "demo: " + u, "Reconciled", "Demo decision: adjustment applied to the next payment certificate.")
             if rng.random() < 0.5:
                 act(r.issue_id, "demo: " + u, "Closed", "Demo decision: closed after payment.")
+
+
+# ---------------------------------------------------------------- risk register (editable, every change logged)
+import json as _json
+
+RISK_FIELDS = ["title", "category", "cause", "consequence", "likelihood", "impact_cost", "impact_days", "owner", "response", "action",
+               "due", "status"]
+
+
+def _risk_con():
+    con = _con()
+    con.execute("""CREATE TABLE IF NOT EXISTS risks (program TEXT, risk_id TEXT, project_id TEXT, data TEXT, raised TEXT,
+                   updated_at TEXT, updated_by TEXT, PRIMARY KEY (program, risk_id))""")
+    con.execute("""CREATE TABLE IF NOT EXISTS risk_events (event_id INTEGER PRIMARY KEY AUTOINCREMENT, program TEXT, risk_id TEXT,
+                   ts TEXT, user TEXT, change TEXT)""")
+    return con
+
+
+def risks_load(program, seed=None):
+    con = _risk_con()
+    rows = con.execute("SELECT risk_id, project_id, data, raised, updated_at, updated_by FROM risks WHERE program=?", (program,)).fetchall()
+    if not rows and seed is not None and len(seed):
+        for r in seed.to_dict("records"):
+            con.execute("INSERT INTO risks VALUES (?,?,?,?,?,?,?)", (program, r["risk_id"], r["project_id"],
+                        _json.dumps({k: (str(r[k]) if k == "due" else r[k]) for k in RISK_FIELDS}, default=float),
+                        str(r.get("raised", "")), _now(), "seed"))
+        con.commit()
+        rows = con.execute("SELECT risk_id, project_id, data, raised, updated_at, updated_by FROM risks WHERE program=?", (program,)).fetchall()
+    con.close()
+    out = [{"risk_id": a, "project_id": b, **_json.loads(c), "raised": d, "updated_at": e, "updated_by": f} for a, b, c, d, e, f in rows]
+    return pd.DataFrame(out)
+
+
+def risks_save(program, edited, user):
+    """Write changed rows; each changed field becomes one logged change. New rows get the next id."""
+    if not (user and user.strip()):
+        raise ValueError("Enter your name: every change to the register is recorded against a person.")
+    con = _risk_con()
+    cur = {a: _json.loads(c) for a, c in con.execute("SELECT risk_id, data FROM risks WHERE program=?", (program,))}
+    n = 0
+    for r in edited.to_dict("records"):
+        rid = r.get("risk_id")
+        new = {k: (str(r[k]) if k == "due" else r[k]) for k in RISK_FIELDS}
+        new = {k: (None if isinstance(v, float) and v != v else v) for k, v in new.items()}
+        if not rid or rid not in cur:
+            if not new.get("title"):
+                continue
+            rid = f"R-{len(cur) + 1:03d}"
+            while rid in cur:
+                rid = f"R-{int(rid[2:]) + 1:03d}"
+            con.execute("INSERT INTO risks VALUES (?,?,?,?,?,?,?)", (program, rid, r.get("project_id") or "ALL", _json.dumps(new, default=float),
+                        _now()[:10], _now(), user.strip()))
+            con.execute("INSERT INTO risk_events (program, risk_id, ts, user, change) VALUES (?,?,?,?,?)",
+                        (program, rid, _now(), user.strip(), f"Raised: {new.get('title')}"))
+            cur[rid] = new
+            n += 1
+            continue
+        old = cur[rid]
+        diff = [f"{k}: {old.get(k)} → {new.get(k)}" for k in RISK_FIELDS if str(old.get(k)) != str(new.get(k))]
+        if diff:
+            con.execute("UPDATE risks SET data=?, updated_at=?, updated_by=? WHERE program=? AND risk_id=?",
+                        (_json.dumps(new, default=float), _now(), user.strip(), program, rid))
+            con.execute("INSERT INTO risk_events (program, risk_id, ts, user, change) VALUES (?,?,?,?,?)",
+                        (program, rid, _now(), user.strip(), "; ".join(diff)))
+            n += 1
+    con.commit()
+    con.close()
+    return n
+
+
+def risk_history(program):
+    con = _risk_con()
+    df = pd.read_sql_query("SELECT ts, user, risk_id, change FROM risk_events WHERE program=? ORDER BY event_id DESC", con, params=(program,))
+    con.close()
+    return df

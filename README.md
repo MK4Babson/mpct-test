@@ -53,8 +53,31 @@ makes the four money measures real: flagged, under review, confirmed adjustment,
 is SQLite (`src/decisions.py`) and resets when the hosted app restarts; the decision log downloads as CSV. "Load demo decisions"
 fills invented decisions, marked *demo*, to show the workflow.
 
+**Site readiness & field data.** For each West Texas building: due-diligence and readiness items (land, geotech, permits,
+power interconnection, substation, water, fiber) tied to the schedule task each one gates; utilities with capacity secured vs
+needed; a four-way match that sets drone-survey quantities, design-model (Revit/IFC export) quantities and GPS equipment days
+and deliveries against what contractors bill; BIM/VDC coordination (open clashes by trade pair, RFIs, and clashes on work under
+way or starting within 45 days); and a weighted site-selection score for the next campus. Built by `src/build_site.py`; checks
+in `src/field.py` feed the Issues & decisions record; 27 planted errors, all caught.
+
 **Labs and limits.** Macro, ML, patterns, carbon and BigQuery sit under *Labs* as method demonstrations. *What this is not (yet)*
 lists every known limit and what a real pilot would test.
+
+## Program-management layer: the weekly and monthly rhythm
+
+The menus follow a program manager's rhythm: **Today** (decisions), **This week** (lookahead, risks, handovers, safety, site,
+materials, schedule), **This month** (cost report, pay applications, issues, change orders), **Leadership**, **Labs** and **Data**.
+
+| Page | Question it answers | How |
+|---|---|---|
+| 6-week lookahead | Is the work starting in the next 42 days ready? | Each task checked for material shortfalls, late long-lead equipment, late handovers, site readiness, open high-severity clashes and unanswered RFIs. Blocked / At risk / Ready. |
+| Cost report | Where will each building finish against its budget? | Current budget, committed, spent (work in place), pending changes (in full), trends × chance, forecast at completion, variance; contingency used, earmarked and free; contingency log. |
+| Earned value (on the cost report) | Is the money turning into work? | Planned value from the baseline, earned value = verified work at contract prices, actual cost = billed. CPI, SPI, cost and schedule variance, forecast if CPI holds (compared with the cost report forecast), TCPI, S-curves. On an owner's program CPI below 1 means billing is ahead of verified work. |
+| Risk register | Which risks could hurt us, and who owns them? | Likelihood × impact heat map, exposure = chance × cost, owner, response, due date. Editable in place; every change saved with a name and time. |
+| Handovers between contractors | Is each prime handing over on time to the next? | Seven handovers per building (civil → shell → MEP → commissioning → owner IT), tied to the tasks on both sides, with acceptance criteria. |
+| Safety, quality & commissioning | Is the work safe, right first time, and ready to hand over? | TRIR and LTIR per 200,000 hours by contractor, first-time inspection pass rate, open punch list by priority, commissioning L1–L5 progress. |
+
+Rebuild the data with `python src/build_pm.py`. Calculations are in `src/pm.py`.
 
 ## Interface
 
@@ -293,6 +316,7 @@ python src/build_training.py                                   # 13 synthetic pr
 python src/build_extras.py                                     # market, bid, cash, carbon, CO text, approval logs
 python src/build_scm.py                                        # materials: items, stores, ledger, deliveries, open orders
 python src/build_macro.py                                      # global markets: money, rates, FX, BOP, labor, tariffs, risk
+python src/build_pm.py                                         # budget lines, trends, risks, handovers, safety, quality, commissioning
 python src/bigquery_export.py                                  # BigQuery + Looker package
 ```
 

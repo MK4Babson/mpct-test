@@ -27,11 +27,30 @@ LIMITS = [
     ]),
     ("Schedule", [
         "Each building uses a template task network with illustrative durations, not the contractors' Primavera P6 schedules.",
-        "No integrated master schedule and no cross-prime handovers, which is where most owner schedule risk sits.",
+        "No integrated master schedule. Handovers between contractors are tracked as a register tied to the schedule tasks, "
+        "but forecast dates are entered, not recalculated from the contractors' own schedules.",
         "The Monte Carlo varies tasks independently (no correlation), and the delay-claim tab is screening only, not forensic "
         "delay analysis.",
         "Verified quantity is used as progress. Real earned progress often needs milestone rules, especially for testing and "
         "commissioning.",
+    ]),
+    ("Site readiness and field data", [
+        "Drone, design-model (BIM) and GPS data are test files shaped like the exports those tools produce; the app does not "
+        "process drone images or Revit models itself, and no live GPS feed is connected.",
+        "Readiness dates, utility capacities, clashes and RFIs are test data. Site selection is a transparent weighted score for "
+        "screening, not a site decision: shortlisted sites still need utility studies, a geotechnical survey and title work.",
+    ]),
+    ("Program-management registers", [
+        "Budget lines, owner costs, trends, risks, handovers, safety, inspections, punch list and commissioning are test data "
+        "for the West Texas program only; the canal program does not have them yet.",
+        "The cost report counts pending change orders in full and trends by their chance. Real programs also forecast "
+        "remaining quantities and labor productivity, which this does not.",
+        "Earned value uses what contractors billed as actual cost, because that is what an owner pays; it does not see the "
+        "contractors' internal costs. Planned value comes from one baseline per building, not a resource-loaded schedule.",
+        "The risk register saves to a local database on the server. A hosted version resets when the app restarts; a real "
+        "deployment needs a managed database and sign-in.",
+        "Safety rates are shown per 200,000 hours. With a few incidents per contractor the rates swing a lot, so the app only "
+        "flags a contractor with at least two incidents and more than twice the program rate.",
     ]),
     ("Cost models", [
         "Alpha (growth beyond the market) is a residual, not proof of poor contractor performance.",

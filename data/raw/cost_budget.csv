@@ -1,0 +1,55 @@
+project_id,cost_code,description,category,prime_id,original_budget
+WTX-A1,WTX-A1-CIVI,Civil prime contract,Construction,PRM-C,42690870.85
+WTX-A1,WTX-A1-MECH,Mechanical prime contract,Construction,PRM-M,19167364.24
+WTX-A1,WTX-A1-ELEC,Electrical prime contract,Construction,PRM-E,16104608.35
+WTX-A1,WTX-A1-OWN-01,"Design, BIM and VDC",Owner costs,,1028184.0
+WTX-A1,WTX-A1-OWN-02,Owner's representative (ORPM),Owner costs,,685456.0
+WTX-A1,WTX-A1-OWN-03,Utility interconnection fees,Owner costs,,514092.0
+WTX-A1,WTX-A1-OWN-04,Permits and inspections,Owner costs,,171364.0
+WTX-A1,WTX-A1-OWN-05,Testing and commissioning agent,Owner costs,,257046.0
+WTX-A1,WTX-A1-CONT,Owner contingency,Contingency,,5063014.56
+WTX-A2,WTX-A2-CIVI,Civil prime contract,Construction,PRM-C,37666347.12
+WTX-A2,WTX-A2-MECH,Mechanical prime contract,Construction,PRM-M,18068185.69
+WTX-A2,WTX-A2-ELEC,Electrical prime contract,Construction,PRM-E,12258484.0
+WTX-A2,WTX-A2-OWN-06,"Design, BIM and VDC",Owner costs,,871656.0
+WTX-A2,WTX-A2-OWN-07,Owner's representative (ORPM),Owner costs,,581104.0
+WTX-A2,WTX-A2-OWN-08,Utility interconnection fees,Owner costs,,435828.0
+WTX-A2,WTX-A2-OWN-09,Permits and inspections,Owner costs,,145276.0
+WTX-A2,WTX-A2-OWN-10,Testing and commissioning agent,Owner costs,,217914.0
+WTX-A2,WTX-A2-CONT,Owner contingency,Contingency,,2393205.19
+WTX-B1,WTX-B1-CIVI,Civil prime contract,Construction,PRM-C,48768904.9
+WTX-B1,WTX-B1-MECH,Mechanical prime contract,Construction,PRM-M,23973054.93
+WTX-B1,WTX-B1-ELEC,Electrical prime contract,Construction,PRM-E,17839335.25
+WTX-B1,WTX-B1-OWN-11,"Design, BIM and VDC",Owner costs,,1130004.0
+WTX-B1,WTX-B1-OWN-12,Owner's representative (ORPM),Owner costs,,753336.0
+WTX-B1,WTX-B1-OWN-13,Utility interconnection fees,Owner costs,,565002.0
+WTX-B1,WTX-B1-OWN-14,Permits and inspections,Owner costs,,188334.0
+WTX-B1,WTX-B1-OWN-15,Testing and commissioning agent,Owner costs,,282501.0
+WTX-B1,WTX-B1-CONT,Owner contingency,Contingency,,666527.92
+WTX-B2,WTX-B2-CIVI,Civil prime contract,Construction,PRM-C,37303586.74
+WTX-B2,WTX-B2-MECH,Mechanical prime contract,Construction,PRM-M,17253192.04
+WTX-B2,WTX-B2-ELEC,Electrical prime contract,Construction,PRM-E,13040586.44
+WTX-B2,WTX-B2-OWN-16,"Design, BIM and VDC",Owner costs,,867468.0
+WTX-B2,WTX-B2-OWN-17,Owner's representative (ORPM),Owner costs,,578312.0
+WTX-B2,WTX-B2-OWN-18,Utility interconnection fees,Owner costs,,433734.0
+WTX-B2,WTX-B2-OWN-19,Permits and inspections,Owner costs,,144578.0
+WTX-B2,WTX-B2-OWN-20,Testing and commissioning agent,Owner costs,,216867.0
+WTX-B2,WTX-B2-CONT,Owner contingency,Contingency,,2450675.78
+WTX-C1,WTX-C1-CIVI,Civil prime contract,Construction,PRM-C,47793302.66
+WTX-C1,WTX-C1-MECH,Mechanical prime contract,Construction,PRM-M,20100787.58
+WTX-C1,WTX-C1-ELEC,Electrical prime contract,Construction,PRM-E,16180360.37
+WTX-C1,WTX-C1-OWN-21,"Design, BIM and VDC",Owner costs,,1074876.0
+WTX-C1,WTX-C1-OWN-22,Owner's representative (ORPM),Owner costs,,716584.0
+WTX-C1,WTX-C1-OWN-23,Utility interconnection fees,Owner costs,,537438.0
+WTX-C1,WTX-C1-OWN-24,Permits and inspections,Owner costs,,179146.0
+WTX-C1,WTX-C1-OWN-25,Testing and commissioning agent,Owner costs,,268719.0
+WTX-C1,WTX-C1-CONT,Owner contingency,Contingency,,2721786.39
+WTX-C2,WTX-C2-CIVI,Civil prime contract,Construction,PRM-C,33820351.6
+WTX-C2,WTX-C2-MECH,Mechanical prime contract,Construction,PRM-M,15767261.14
+WTX-C2,WTX-C2-ELEC,Electrical prime contract,Construction,PRM-E,13109271.21
+WTX-C2,WTX-C2-OWN-26,"Design, BIM and VDC",Owner costs,,806484.0
+WTX-C2,WTX-C2-OWN-27,Owner's representative (ORPM),Owner costs,,537656.0
+WTX-C2,WTX-C2-OWN-28,Utility interconnection fees,Owner costs,,403242.0
+WTX-C2,WTX-C2-OWN-29,Permits and inspections,Owner costs,,134414.0
+WTX-C2,WTX-C2-OWN-30,Testing and commissioning agent,Owner costs,,201621.0
+WTX-C2,WTX-C2-CONT,Owner contingency,Contingency,,2426699.05

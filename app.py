@@ -56,6 +56,8 @@ from ui import macro_pages as GM  # noqa: E402
 from ui import limits_page as LIM  # noqa: E402
 from ui import payapp_pages as PAY  # noqa: E402
 from ui import front_page as FP  # noqa: E402
+from ui import site_page as SITE  # noqa: E402
+from ui import pm_pages as PMP  # noqa: E402
 import decisions as DEC  # noqa: E402
 from ui import pattern_pages as PP  # noqa: E402
 from ui import ops_pages as OP  # noqa: E402
@@ -232,16 +234,17 @@ def _pick_source():
 
 ROLES = {
     "Program manager (everything)": None,
-    "Executive": ["front", "home", "insights", "schedule", "markets", "story", "trends", "mobile", "limits"],
-    "Cost controller": ["front", "home", "insights", "project", "issues", "payapp", "cost", "co", "forecast", "schedule", "materials", "markets", "process", "trends", "analytics", "limits"],
+    "Executive": ["costrep", "risks", "safety", "front", "home", "insights", "site", "schedule", "markets", "story", "trends", "mobile", "limits"],
+    "Cost controller": ["costrep", "risks", "front", "home", "insights", "project", "issues", "payapp", "cost", "co", "forecast", "schedule", "materials", "markets", "process", "trends", "analytics", "limits"],
+    "Site & field engineering": ["lookahead", "handovers", "safety", "risks", "front", "home", "insights", "project", "site", "schedule", "materials", "issues", "intake", "limits"],
     "Accounts payable": ["front", "home", "insights", "issues", "payapp", "analytics", "intake", "process", "mobile", "limits"],
-    "Contractor manager": ["front", "home", "insights", "issues", "contractors", "patterns", "co", "schedule", "materials", "ml", "intake", "limits"],
-    "Materials & procurement": ["front", "home", "insights", "materials", "markets", "schedule", "cost", "limits"],
+    "Contractor manager": ["handovers", "safety", "lookahead", "front", "home", "insights", "issues", "contractors", "patterns", "co", "schedule", "materials", "ml", "intake", "limits"],
+    "Materials & procurement": ["lookahead", "risks", "front", "home", "insights", "site", "materials", "markets", "schedule", "cost", "limits"],
     "Sustainability lead": ["front", "home", "insights", "carbon", "story", "limits"],
 }
 ROLE_FOCUS = {
-    "Executive": "Health, the five-minute story and trends.",
-    "Cost controller": "Budget, forecasts, fair prices, change orders and cash.",
+    "Executive": "Decisions, cost report, top risks, safety and the five-minute story.",
+    "Cost controller": "Cost report, contingency, forecasts, fair prices, change orders and cash.",
     "Accounts payable": "Bills on hold, intake, cycle time and the decision queue.",
     "Contractor manager": "Contractor quality, patterns, change orders and the review queue.",
     "Sustainability lead": "Embodied carbon and the low-carbon what-ifs.",
@@ -867,17 +870,23 @@ PAGES = {
     "materials": st.Page(lambda: SCM.page(ctx), title="Materials & supply chain", icon=":material/inventory_2:", url_path="materials"),
     "markets": st.Page(lambda: (LIM.lab_banner(), GM.page(ctx)), title="Global markets & trade", icon=":material/currency_exchange:", url_path="global-markets"),
     "payapp": st.Page(lambda: PAY.payapp_page(ctx), title="Pay applications (G702/G703)", icon=":material/receipt_long:", url_path="pay-applications"),
+    "site": st.Page(lambda: SITE.page(ctx), title="Site readiness & field data", icon=":material/construction:", url_path="site-readiness"),
     "issues": st.Page(lambda: PAY.issues_page(ctx), title="Issues & decisions", icon=":material/fact_check:", url_path="issues"),
     "limits": st.Page(lambda: LIM.page(ctx), title="What this is not (yet)", icon=":material/info:", url_path="limits"),
+    "lookahead": st.Page(lambda: PMP.lookahead_page(ctx), title="6-week lookahead", icon=":material/event_upcoming:", url_path="lookahead"),
+    "costrep": st.Page(lambda: PMP.cost_page(ctx), title="Cost report", icon=":material/request_quote:", url_path="cost-report"),
+    "risks": st.Page(lambda: PMP.risk_page(ctx), title="Risk register", icon=":material/report:", url_path="risks"),
+    "handovers": st.Page(lambda: PMP.handover_page(ctx), title="Handovers between contractors", icon=":material/swap_horiz:", url_path="handovers"),
+    "safety": st.Page(lambda: PMP.sqc_page(ctx), title="Safety, quality & commissioning", icon=":material/health_and_safety:", url_path="safety-quality"),
 }
 
 SECTIONS = {
-    "Overview": ["front", "home", "insights", "project", "trends", "story"],
-    "Bills & contracts": ["issues", "analytics", "payapp", "co", "cost", "contractors"],
-    "Predict": ["forecast", "schedule"],
-    "Supply": ["materials"],
-    "Operations": ["process", "intake", "mobile"],
-    "Labs": ["markets", "ml", "patterns", "carbon", "google", "limits"],
+    "Today": ["front", "insights", "project", "home"],
+    "This week": ["lookahead", "risks", "handovers", "safety", "site", "materials", "schedule"],
+    "This month": ["costrep", "payapp", "issues", "analytics", "co", "cost", "contractors", "process"],
+    "Leadership": ["story", "trends", "forecast", "mobile"],
+    "Labs": ["markets", "ml", "patterns", "carbon", "google"],
+    "Data": ["intake", "limits"],
 }
 allowed = ROLES.get(st.session_state.get("role"), None)
 nav_dict = {sec: [PAGES[k] for k in keys if allowed is None or k in allowed] for sec, keys in SECTIONS.items()}

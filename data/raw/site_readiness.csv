@@ -1,0 +1,67 @@
+project_id,item,owner,gates_task,needed_by,planned,forecast,status
+WTX-A1,Land and zoning,Real estate,A01,2026-01-01,2025-09-03,2025-09-03,Complete
+WTX-A1,Geotechnical survey,Site engineering,A05,2026-02-25,2025-11-27,2025-11-27,Complete
+WTX-A1,Environmental review,Environmental,A01,2026-01-01,2025-11-02,2025-11-02,Complete
+WTX-A1,Stormwater permit (SWPPP),Environmental,A01,2026-01-01,2025-12-12,2025-12-12,Complete
+WTX-A1,Building permit,Permitting,A07,2026-04-06,2026-03-07,2026-03-07,Complete
+WTX-A1,Road access and haul route,Site engineering,A02,2026-01-12,2025-12-28,2025-12-28,Complete
+WTX-A1,Construction power (temporary),Utilities,A01,2026-01-01,2025-12-22,2025-12-22,Complete
+WTX-A1,Utility interconnection agreement,Utilities,A25,2026-08-21,2026-03-24,2026-03-24,Complete
+WTX-A1,Substation and feeder,Utilities,A25,2026-08-21,2026-07-22,2026-07-22,Complete
+WTX-A1,Permanent water connection,Utilities,A19,2026-06-17,2026-05-28,2026-05-28,Complete
+WTX-A1,Fiber route and conduit,Utilities,A26,2026-08-27,2026-07-18,2026-07-18,Complete
+WTX-A2,Land and zoning,Real estate,A01,2026-01-01,2025-09-03,2025-09-03,Complete
+WTX-A2,Geotechnical survey,Site engineering,A05,2026-02-25,2025-11-27,2025-11-27,Complete
+WTX-A2,Environmental review,Environmental,A01,2026-01-01,2025-11-02,2025-11-02,Complete
+WTX-A2,Stormwater permit (SWPPP),Environmental,A01,2026-01-01,2025-12-12,2025-12-12,Complete
+WTX-A2,Building permit,Permitting,A07,2026-04-06,2026-03-07,2026-03-07,Complete
+WTX-A2,Road access and haul route,Site engineering,A02,2026-01-12,2025-12-28,2025-12-28,Complete
+WTX-A2,Construction power (temporary),Utilities,A01,2026-01-01,2025-12-22,2025-12-22,Complete
+WTX-A2,Utility interconnection agreement,Utilities,A25,2026-08-21,2026-03-24,2026-03-24,Complete
+WTX-A2,Substation and feeder,Utilities,A25,2026-08-21,2026-07-22,2026-07-22,Complete
+WTX-A2,Permanent water connection,Utilities,A19,2026-06-17,2026-05-28,2026-05-28,Complete
+WTX-A2,Fiber route and conduit,Utilities,A26,2026-08-27,2026-07-18,2026-07-18,Complete
+WTX-B1,Land and zoning,Real estate,A01,2026-02-01,2025-10-04,2025-10-04,Complete
+WTX-B1,Geotechnical survey,Site engineering,A05,2026-03-22,2025-12-22,2025-12-22,Complete
+WTX-B1,Environmental review,Environmental,A01,2026-02-01,2025-12-03,2025-12-03,Complete
+WTX-B1,Stormwater permit (SWPPP),Environmental,A01,2026-02-01,2026-01-12,2026-01-12,Complete
+WTX-B1,Building permit,Permitting,A07,2026-04-26,2026-03-27,2026-03-27,Complete
+WTX-B1,Road access and haul route,Site engineering,A02,2026-02-10,2026-01-26,2026-01-26,Complete
+WTX-B1,Construction power (temporary),Utilities,A01,2026-02-01,2026-01-22,2026-01-22,Complete
+WTX-B1,Utility interconnection agreement,Utilities,A25,2026-08-26,2026-03-29,2026-03-29,Complete
+WTX-B1,Substation and feeder,Utilities,A25,2026-08-26,2026-07-27,2026-07-27,Complete
+WTX-B1,Permanent water connection,Utilities,A19,2026-06-29,2026-06-09,2026-06-09,Complete
+WTX-B1,Fiber route and conduit,Utilities,A26,2026-08-31,2026-07-22,2026-07-22,Complete
+WTX-B2,Land and zoning,Real estate,A01,2026-03-01,2025-11-01,2025-11-01,Complete
+WTX-B2,Geotechnical survey,Site engineering,A05,2026-04-20,2026-01-20,2026-01-20,Complete
+WTX-B2,Environmental review,Environmental,A01,2026-03-01,2025-12-31,2025-12-31,Complete
+WTX-B2,Stormwater permit (SWPPP),Environmental,A01,2026-03-01,2026-02-09,2026-02-09,Complete
+WTX-B2,Building permit,Permitting,A07,2026-05-25,2026-04-25,2026-04-25,Complete
+WTX-B2,Road access and haul route,Site engineering,A02,2026-03-11,2026-02-24,2026-02-24,Complete
+WTX-B2,Construction power (temporary),Utilities,A01,2026-03-01,2026-02-19,2026-02-19,Complete
+WTX-B2,Utility interconnection agreement,Utilities,A25,2026-09-25,2026-04-28,2026-11-02,At risk
+WTX-B2,Substation and feeder,Utilities,A25,2026-09-25,2026-08-26,2026-08-19,In progress
+WTX-B2,Permanent water connection,Utilities,A19,2026-07-29,2026-07-09,2026-07-09,Complete
+WTX-B2,Fiber route and conduit,Utilities,A26,2026-09-30,2026-08-21,2026-08-11,In progress
+WTX-C1,Land and zoning,Real estate,A01,2026-04-01,2025-12-02,2025-12-02,Complete
+WTX-C1,Geotechnical survey,Site engineering,A05,2026-05-14,2026-02-13,2026-02-13,Complete
+WTX-C1,Environmental review,Environmental,A01,2026-04-01,2026-01-31,2026-01-31,Complete
+WTX-C1,Stormwater permit (SWPPP),Environmental,A01,2026-04-01,2026-03-12,2026-03-12,Complete
+WTX-C1,Building permit,Permitting,A07,2026-06-14,2026-05-15,2026-05-15,Complete
+WTX-C1,Road access and haul route,Site engineering,A02,2026-04-09,2026-03-25,2026-03-25,Complete
+WTX-C1,Construction power (temporary),Utilities,A01,2026-04-01,2026-03-22,2026-03-22,Complete
+WTX-C1,Utility interconnection agreement,Utilities,A25,2026-09-30,2026-05-03,2026-05-07,In progress
+WTX-C1,Substation and feeder,Utilities,A25,2026-09-30,2026-08-31,2026-11-23,At risk
+WTX-C1,Permanent water connection,Utilities,A19,2026-08-10,2026-07-21,2026-07-21,Complete
+WTX-C1,Fiber route and conduit,Utilities,A26,2026-10-04,2026-08-25,2026-08-25,In progress
+WTX-C2,Land and zoning,Real estate,A01,2026-05-01,2026-01-01,2026-01-01,Complete
+WTX-C2,Geotechnical survey,Site engineering,A05,2026-07-02,2026-04-03,2026-04-03,Complete
+WTX-C2,Environmental review,Environmental,A01,2026-05-01,2026-03-02,2026-03-02,Complete
+WTX-C2,Stormwater permit (SWPPP),Environmental,A01,2026-05-01,2026-04-11,2026-04-11,Complete
+WTX-C2,Building permit,Permitting,A07,2026-08-14,2026-07-15,2026-07-15,Complete
+WTX-C2,Road access and haul route,Site engineering,A02,2026-05-13,2026-04-28,2026-04-28,Complete
+WTX-C2,Construction power (temporary),Utilities,A01,2026-05-01,2026-04-21,2026-04-21,Complete
+WTX-C2,Utility interconnection agreement,Utilities,A25,2027-01-15,2026-08-18,2026-08-09,In progress
+WTX-C2,Substation and feeder,Utilities,A25,2027-01-15,2026-12-16,2026-12-14,In progress
+WTX-C2,Permanent water connection,Utilities,A19,2026-11-04,2026-10-15,2026-11-25,At risk
+WTX-C2,Fiber route and conduit,Utilities,A26,2027-01-21,2026-12-12,2027-02-02,At risk

@@ -1,0 +1,44 @@
+project_id,date,amount,reason,approved_by,reference
+WTX-A1,2026-02-28,222174.84,Change order CO-WTX-A1-M-02: Added scope: Air-cooled chiller - set/connect,Program director,CO-WTX-A1-M-02
+WTX-A1,2026-02-28,1588174.2,Change order CO-WTX-A1-C-03: Added scope: Structural concrete - foundations,Program director,CO-WTX-A1-C-03
+WTX-A1,2026-04-30,143418.45,"Change order CO-WTX-A1-E-01: Added scope: Cable tray 24in ladder, installed",Program director,CO-WTX-A1-E-01
+WTX-A1,2026-04-30,543243.61,Change order CO-WTX-A1-C-02: Added scope: Reinforcing steel,Program director,CO-WTX-A1-C-02
+WTX-A1,2026-05-31,372125.1,"Change order CO-WTX-A1-E-03: Added scope: Busway 4000A, installed",Program director,CO-WTX-A1-E-03
+WTX-A1,2026-06-04,14545.5,Owner cost overrun: Testing and commissioning agent,Program director,Budget transfer
+WTX-A1,2026-06-17,4312.43,Owner cost overrun: Utility interconnection fees,Program director,Budget transfer
+WTX-A1,2026-07-05,5234.78,Owner cost overrun: Owner's representative (ORPM),Program director,Budget transfer
+WTX-A1,2026-07-28,45761.89,"Owner cost overrun: Design, BIM and VDC",Program director,Budget transfer
+WTX-A2,2026-02-28,136457.3,"Change order CO-WTX-A2-E-02: Added scope: Busway 4000A, installed",Program director,CO-WTX-A2-E-02
+WTX-A2,2026-02-28,393937.19,Change order CO-WTX-A2-M-01: Added scope: Chilled water pipe 12in welded steel,Program director,CO-WTX-A2-M-01
+WTX-A2,2026-03-31,295070.46,Change order CO-WTX-A2-C-01: Added scope: Mass excavation,Program director,CO-WTX-A2-C-01
+WTX-A2,2026-05-31,144724.56,"Change order CO-WTX-A2-E-01: Added scope: Conduit 4in PVC-coated RGS, installed",Program director,CO-WTX-A2-E-01
+WTX-A2,2026-05-31,216145.84,Change order CO-WTX-A2-C-04: Added scope: Concrete-encased duct bank,Program director,CO-WTX-A2-C-04
+WTX-A2,2026-07-02,9480.34,Owner cost overrun: Testing and commissioning agent,Program director,Budget transfer
+WTX-A2,2026-07-28,11169.17,"Owner cost overrun: Design, BIM and VDC",Program director,Budget transfer
+WTX-B1,2026-03-31,403732.34,Change order CO-WTX-B1-M-02: Added scope: Galvanized ductwork,Program director,CO-WTX-B1-M-02
+WTX-B1,2026-03-31,1927231.04,Change order CO-WTX-B1-C-02: Added scope: Structural concrete - foundations,Program director,CO-WTX-B1-C-02
+WTX-B1,2026-05-31,1065642.22,Change order CO-WTX-B1-C-04: Added scope: Reinforcing steel,Program director,CO-WTX-B1-C-04
+WTX-B1,2026-07-21,2481.3,Owner cost overrun: Testing and commissioning agent,Program director,Budget transfer
+WTX-B1,2026-07-23,44526.26,Owner cost overrun: Owner's representative (ORPM),Program director,Budget transfer
+WTX-B1,2026-08-18,1973.34,Owner cost overrun: Permits and inspections,Program director,Budget transfer
+WTX-B2,2026-05-31,67885.98,"Change order CO-WTX-B2-E-01: Added scope: Conduit 4in PVC-coated RGS, installed",Program director,CO-WTX-B2-E-01
+WTX-B2,2026-05-31,297600.56,Change order CO-WTX-B2-M-02: Added scope: Galvanized ductwork,Program director,CO-WTX-B2-M-02
+WTX-B2,2026-05-31,105863.52,Change order CO-WTX-B2-M-04: Added scope: Coolant distribution unit (CDU) - set/connect,Program director,CO-WTX-B2-M-04
+WTX-B2,2026-05-31,133056.36,Change order CO-WTX-B2-C-02: Added scope: Concrete-encased duct bank,Program director,CO-WTX-B2-C-02
+WTX-B2,2026-07-17,446.94,"Owner cost overrun: Design, BIM and VDC",Program director,Budget transfer
+WTX-B2,2026-07-31,198537.21,Change order CO-WTX-B2-E-03: Added scope: Generator set - place and terminate,Program director,CO-WTX-B2-E-03
+WTX-B2,2026-07-31,1108611.9,Change order CO-WTX-B2-C-01: Added scope: Reinforcing steel,Program director,CO-WTX-B2-C-01
+WTX-B2,2026-08-04,4270.83,Owner cost overrun: Owner's representative (ORPM),Program director,Budget transfer
+WTX-C1,2026-05-31,450262.8,Change order CO-WTX-C1-C-03: Added scope: Aggregate base course,Program director,CO-WTX-C1-C-03
+WTX-C1,2026-06-30,137020.52,Change order CO-WTX-C1-M-01: Added scope: CRAH unit - set/connect,Program director,CO-WTX-C1-M-01
+WTX-C1,2026-06-30,525970.8,Change order CO-WTX-C1-M-02: Added scope: Chilled water pipe 12in welded steel,Program director,CO-WTX-C1-M-02
+WTX-C1,2026-07-12,5525.54,Owner cost overrun: Testing and commissioning agent,Program director,Budget transfer
+WTX-C1,2026-07-31,121079.14,"Change order CO-WTX-C1-E-02: Added scope: Cable tray 24in ladder, installed",Program director,CO-WTX-C1-E-02
+WTX-C1,2026-08-15,59376.74,"Owner cost overrun: Design, BIM and VDC",Program director,Budget transfer
+WTX-C1,2026-08-31,386659.12,Change order CO-WTX-C1-C-01: Added scope: Aggregate base course,Program director,CO-WTX-C1-C-01
+WTX-C1,2026-08-31,934488.54,Change order CO-WTX-C1-C-02: Added scope: Reinforcing steel,Program director,CO-WTX-C1-C-02
+WTX-C1,2026-08-31,333747.94,Change order CO-WTX-C1-C-04: Added scope: Aggregate base course,Program director,CO-WTX-C1-C-04
+WTX-C2,2026-07-02,20583.98,Owner cost overrun: Owner's representative (ORPM),Program director,Budget transfer
+WTX-C2,2026-07-27,2391.08,Owner cost overrun: Testing and commissioning agent,Program director,Budget transfer
+WTX-C2,2026-07-29,17576.99,Owner cost overrun: Utility interconnection fees,Program director,Budget transfer
+WTX-C2,2026-07-31,113728.67,Change order CO-WTX-C2-M-02: Added scope: CRAH unit - set/connect,Program director,CO-WTX-C2-M-02

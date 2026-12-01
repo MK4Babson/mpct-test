@@ -1,0 +1,10 @@
+project_id,trend,trade,amount,probability,basis,raised
+WTX-C1,Acceleration to recover the late substation,Electrical,620000,0.6,Substation forecast 54 days late,2026-07-29
+WTX-C1,Temporary generators until permanent power,Electrical,280000,0.7,Bridge power for commissioning,2026-07-23
+WTX-B2,Phased energization while power capacity is short,Electrical,410000,0.5,Only 75% of power secured,2026-07-25
+WTX-B2,Generator expediting premium,Electrical,190000,0.8,Generator arriving after need date,2026-08-05
+WTX-C2,Rock excavation beyond the geotechnical baseline,Civil,340000,0.4,Hard caliche found in grid E,2026-07-06
+WTX-C2,Water hauling until permanent connection,Civil,95000,0.6,Water connection 21 days late,2026-07-04
+WTX-A1,Copper price escalation on remaining cable,Electrical,150000,0.5,Escalation clause on MV cable,2026-08-09
+WTX-B1,Additional fire-stopping after inspection,Mechanical,120000,0.7,Inspector comments on penetrations,2026-08-14
+WTX-A2,Extended general conditions (2 weeks),Civil,160000,0.3,Possible delay to substantial completion,2026-08-02

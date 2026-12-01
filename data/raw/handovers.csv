@@ -1,0 +1,43 @@
+project_id,handover,from_party,to_party,from_task,to_task,planned,forecast,actual,accepted_by_receiver,criteria
+WTX-A1,Foundations and slab released for steel,Civil,Shell contractor,A05,A07,2026-04-06,2026-04-07,2026-04-07,Yes,Slab cured; anchor bolts surveyed
+WTX-A1,Duct banks complete for conduit,Civil,Electrical,A04,A09,2026-02-25,2026-02-27,2026-02-27,Yes,Duct banks proofed and mandrelled
+WTX-A1,Building dried in; rooms released for MEP,Shell contractor,Electrical and Mechanical,A07,A10,2026-06-01,2026-06-04,2026-06-04,Yes,Roof watertight; temporary conditioning on
+WTX-A1,Equipment yard pads ready,Civil,Electrical and Mechanical,A08,A14,2026-03-09,2026-03-08,2026-03-08,Yes,Pads cured; embeds surveyed
+WTX-A1,Permanent power energized for start-up,Electrical,Mechanical and Commissioning,A25,A26,2026-08-27,2026-08-31,2026-08-31,Yes,Utility energized; switchgear tested
+WTX-A1,Cooling systems ready for functional tests,Mechanical,Commissioning,A23,A26,2026-07-23,2026-07-22,2026-07-22,Yes,Pre-functional checklists signed
+WTX-A1,Data halls released for IT fit-out,Commissioning,Owner IT,A27,A28,2026-09-30,2026-10-02,,,L5 integrated test passed
+WTX-A2,Foundations and slab released for steel,Civil,Shell contractor,A05,A07,2026-04-06,2026-04-07,2026-04-07,Yes,Slab cured; anchor bolts surveyed
+WTX-A2,Duct banks complete for conduit,Civil,Electrical,A04,A09,2026-02-25,2026-02-26,2026-02-26,Yes,Duct banks proofed and mandrelled
+WTX-A2,Building dried in; rooms released for MEP,Shell contractor,Electrical and Mechanical,A07,A10,2026-06-01,2026-06-04,2026-06-04,Yes,Roof watertight; temporary conditioning on
+WTX-A2,Equipment yard pads ready,Civil,Electrical and Mechanical,A08,A14,2026-03-09,2026-03-07,2026-03-07,Yes,Pads cured; embeds surveyed
+WTX-A2,Permanent power energized for start-up,Electrical,Mechanical and Commissioning,A25,A26,2026-08-27,2026-08-29,2026-08-29,Yes,Utility energized; switchgear tested
+WTX-A2,Cooling systems ready for functional tests,Mechanical,Commissioning,A23,A26,2026-07-23,2026-07-23,2026-07-23,Yes,Pre-functional checklists signed
+WTX-A2,Data halls released for IT fit-out,Commissioning,Owner IT,A27,A28,2026-09-30,2026-09-27,,,L5 integrated test passed
+WTX-B1,Foundations and slab released for steel,Civil,Shell contractor,A05,A07,2026-04-26,2026-04-29,2026-04-29,Yes,Slab cured; anchor bolts surveyed
+WTX-B1,Duct banks complete for conduit,Civil,Electrical,A04,A09,2026-03-22,2026-03-24,2026-03-24,Yes,Duct banks proofed and mandrelled
+WTX-B1,Building dried in; rooms released for MEP,Shell contractor,Electrical and Mechanical,A07,A10,2026-06-14,2026-06-16,2026-06-16,Yes,Roof watertight; temporary conditioning on
+WTX-B1,Equipment yard pads ready,Civil,Electrical and Mechanical,A08,A14,2026-04-01,2026-04-05,2026-04-05,Yes,Pads cured; embeds surveyed
+WTX-B1,Permanent power energized for start-up,Electrical,Mechanical and Commissioning,A25,A26,2026-08-31,2026-09-01,,,Utility energized; switchgear tested
+WTX-B1,Cooling systems ready for functional tests,Mechanical,Commissioning,A23,A26,2026-07-31,2026-07-31,2026-07-31,Yes,Pre-functional checklists signed
+WTX-B1,Data halls released for IT fit-out,Commissioning,Owner IT,A27,A28,2026-09-30,2026-10-03,,,L5 integrated test passed
+WTX-B2,Foundations and slab released for steel,Civil,Shell contractor,A05,A07,2026-05-25,2026-05-28,2026-05-28,Yes,Slab cured; anchor bolts surveyed
+WTX-B2,Duct banks complete for conduit,Civil,Electrical,A04,A09,2026-04-20,2026-04-19,2026-04-19,Yes,Duct banks proofed and mandrelled
+WTX-B2,Building dried in; rooms released for MEP,Shell contractor,Electrical and Mechanical,A07,A10,2026-07-14,2026-07-18,2026-07-18,Yes,Roof watertight; temporary conditioning on
+WTX-B2,Equipment yard pads ready,Civil,Electrical and Mechanical,A08,A14,2026-04-30,2026-05-01,2026-05-01,Yes,Pads cured; embeds surveyed
+WTX-B2,Permanent power energized for start-up,Electrical,Mechanical and Commissioning,A25,A26,2026-09-30,2026-10-18,,,Utility energized; switchgear tested
+WTX-B2,Cooling systems ready for functional tests,Mechanical,Commissioning,A23,A26,2026-08-30,2026-08-27,2026-08-27,Yes,Pre-functional checklists signed
+WTX-B2,Data halls released for IT fit-out,Commissioning,Owner IT,A27,A28,2026-10-31,2026-10-30,,,L5 integrated test passed
+WTX-C1,Foundations and slab released for steel,Civil,Shell contractor,A05,A07,2026-06-14,2026-06-18,2026-06-18,Yes,Slab cured; anchor bolts surveyed
+WTX-C1,Duct banks complete for conduit,Civil,Electrical,A04,A09,2026-05-14,2026-05-12,2026-05-12,Yes,Duct banks proofed and mandrelled
+WTX-C1,Building dried in; rooms released for MEP,Shell contractor,Electrical and Mechanical,A07,A10,2026-07-28,2026-07-28,2026-07-28,Yes,Roof watertight; temporary conditioning on
+WTX-C1,Equipment yard pads ready,Civil,Electrical and Mechanical,A08,A14,2026-05-23,2026-06-16,2026-06-16,Yes,Pads cured; embeds surveyed
+WTX-C1,Permanent power energized for start-up,Electrical,Mechanical and Commissioning,A25,A26,2026-10-04,2026-11-08,,,Utility energized; switchgear tested
+WTX-C1,Cooling systems ready for functional tests,Mechanical,Commissioning,A23,A26,2026-09-07,2026-09-09,,,Pre-functional checklists signed
+WTX-C1,Data halls released for IT fit-out,Commissioning,Owner IT,A27,A28,2026-10-30,2026-10-31,,,L5 integrated test passed
+WTX-C2,Foundations and slab released for steel,Civil,Shell contractor,A05,A07,2026-08-14,2026-08-17,2026-08-17,Yes,Slab cured; anchor bolts surveyed
+WTX-C2,Duct banks complete for conduit,Civil,Electrical,A04,A09,2026-07-02,2026-07-14,2026-07-14,Yes,Duct banks proofed and mandrelled
+WTX-C2,Building dried in; rooms released for MEP,Shell contractor,Electrical and Mechanical,A07,A10,2026-10-16,2026-10-13,,,Roof watertight; temporary conditioning on
+WTX-C2,Equipment yard pads ready,Civil,Electrical and Mechanical,A08,A14,2026-07-14,2026-07-11,2026-07-11,Yes,Pads cured; embeds surveyed
+WTX-C2,Permanent power energized for start-up,Electrical,Mechanical and Commissioning,A25,A26,2027-01-21,2027-01-25,,,Utility energized; switchgear tested
+WTX-C2,Cooling systems ready for functional tests,Mechanical,Commissioning,A23,A26,2026-12-13,2026-12-14,,,Pre-functional checklists signed
+WTX-C2,Data halls released for IT fit-out,Commissioning,Owner IT,A27,A28,2027-02-28,2027-02-25,,,L5 integrated test passed

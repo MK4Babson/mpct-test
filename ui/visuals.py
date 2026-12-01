@@ -216,3 +216,89 @@ def globe(points, tour, height=560):
 
 def structure(kind, progress, height=130, cell=4, seed=7, label=None):
     components.html(structure_html(kind, progress, height, cell, seed, label), height=height + 4)
+
+
+# ---------------------------------------------------------------- illustrated build-up (replaces the pixel version)
+_DC_PARTS = [  # (share of the job at which the part is built, SVG)
+    (0.04, '<rect x="40" y="214" width="920" height="10" rx="2" fill="#a08c6a"/>'),
+    (0.12, '<rect x="110" y="202" width="470" height="12" fill="#b9c2cf"/><rect x="620" y="202" width="230" height="12" fill="#b9c2cf"/>'),
+    (0.22, ''.join(f'<rect x="{x}" y="112" width="6" height="90" fill="#8fa6c8"/>' for x in range(118, 580, 46))
+     + '<rect x="114" y="110" width="466" height="5" fill="#8fa6c8"/>'),
+    (0.34, '<rect x="114" y="114" width="462" height="88" fill="#2f5fa8"/>'
+     + ''.join(f'<rect x="{x}" y="122" width="38" height="72" fill="#3a6dbd"/>' for x in range(122, 570, 46))),
+    (0.44, '<rect x="106" y="102" width="478" height="12" rx="2" fill="#1d3f78"/>'),
+    (0.50, ''.join(f'<rect x="{x}" y="140" width="5" height="62" fill="#8fa6c8"/>' for x in range(626, 850, 44))
+     + '<rect x="624" y="138" width="222" height="5" fill="#8fa6c8"/>'),
+    (0.58, '<rect x="624" y="142" width="222" height="60" fill="#2f5fa8"/>'
+     + ''.join(f'<rect x="{x}" y="150" width="34" height="46" fill="#3a6dbd"/>' for x in range(630, 840, 44))
+     + '<rect x="616" y="132" width="238" height="10" rx="2" fill="#1d3f78"/>'),
+    (0.68, ''.join(f'<g><rect x="{x}" y="84" width="44" height="18" rx="3" fill="#cfd8e6"/><circle cx="{x + 12}" cy="93" r="6" fill="#5b6f8f"/>'
+                   f'<circle cx="{x + 32}" cy="93" r="6" fill="#5b6f8f"/></g>' for x in range(124, 560, 62))
+     + ''.join(f'<rect x="{x}" y="118" width="40" height="14" rx="3" fill="#cfd8e6"/>' for x in range(632, 830, 58))),
+    (0.78, ''.join(f'<g><rect x="{x}" y="172" width="22" height="30" rx="2" fill="#f2b632"/><rect x="{x + 4}" y="164" width="4" height="8" fill="#6b5a2a"/></g>'
+                   for x in range(870, 950, 28))),
+    (0.86, '<g stroke="#c7d2e3" stroke-width="3" fill="none"><path d="M30 214 L48 120 L66 214 M36 160 L60 160 M40 140 L56 140"/>'
+     '<path d="M48 120 C 80 112, 92 108, 106 110" stroke-width="1.5"/></g><rect x="70" y="190" width="30" height="24" fill="#7c8aa3"/>'),
+    (0.95, ''.join(f'<rect x="{x}" y="128" width="30" height="4" rx="2" fill="#6fe3ff" class="glow"/>' for x in range(126, 570, 46))
+     + ''.join(f'<rect x="{x}" y="156" width="26" height="3" rx="1.5" fill="#6fe3ff" class="glow"/>' for x in range(634, 840, 44))),
+]
+_CANAL_PARTS = [
+    (0.06, '<path d="M0 150 L1000 150 L1000 240 L0 240 Z" fill="#5f8f4e"/>'),
+    (0.18, '<path d="M150 150 L300 220 L700 220 L850 150 Z" fill="#9c7a52"/>'),
+    (0.34, '<path d="M150 150 L300 220 L700 220 L850 150 L820 150 L690 210 L310 210 L180 150 Z" fill="#c3c9d2"/>'),
+    (0.48, '<rect x="110" y="138" width="80" height="12" fill="#b49b74"/><rect x="810" y="138" width="80" height="12" fill="#b49b74"/>'),
+    (0.60, ''.join(f'<g><rect x="{x}" y="118" width="12" height="96" fill="#d5dbe4"/></g>' for x in (360, 500, 640))
+     + '<rect x="330" y="112" width="340" height="10" rx="2" fill="#e3e8ef"/>'),
+    (0.74, '<path d="M180 160 L310 210 L690 210 L820 160 Z" fill="#3b8ee8" class="water"/>'),
+    (0.86, ''.join(f'<g><rect x="{x}" y="118" width="4" height="22" fill="#6b4f2a"/><circle cx="{x + 2}" cy="112" r="13" fill="#2f8f46"/></g>'
+                   for x in (40, 80, 920, 960))),
+    (0.96, '<path d="M850 150 L1000 128" stroke="#3b8ee8" stroke-width="6" fill="none"/><path d="M150 150 L0 128" stroke="#3b8ee8" stroke-width="6" fill="none"/>'),
+]
+_ART = {"datacenter": _DC_PARTS, "canal": _CANAL_PARTS, "dam": _CANAL_PARTS}
+
+ART_TEMPLATE = r"""
+<style>
+html,body{margin:0;background:transparent;overflow:hidden;font-family:'Figtree',system-ui,sans-serif}
+#w{position:relative;height:__H__px;border-radius:18px;overflow:hidden;
+   background:radial-gradient(ellipse at 75% 0%,#2a5bb0 0%,rgba(42,91,176,0) 60%),linear-gradient(180deg,#0b1f44 0%,#12305f 70%,#1a3d70 100%)}
+svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:calc(100% - 26px)}
+.tag{position:absolute;top:9px;left:14px;font-weight:700;font-size:10.5px;letter-spacing:.14em;color:#8ab4f8;text-transform:uppercase}
+.pc{position:absolute;top:8px;right:14px;font-weight:700;font-size:12px;color:#ffffff}
+.bar{position:absolute;left:0;bottom:0;height:3px;background:#8ab4f8;width:0;transition:width 2.4s cubic-bezier(.2,.7,.2,1)}
+.p{transform-box:fill-box;transform-origin:50% 100%}
+.p.b{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.p.g *{fill:none !important;stroke:rgba(170,195,240,.38) !important;stroke-width:1.2 !important;stroke-dasharray:4 4}
+@keyframes rise{0%{opacity:0;transform:translateY(14px) scaleY(.6)}100%{opacity:1;transform:none}}
+.glow{filter:drop-shadow(0 0 4px #6fe3ff)}
+.water{animation:fill 2.2s ease-out both}
+@keyframes fill{0%{opacity:.2}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce){.p.b,.water{animation:none}.bar{transition:none}}
+</style>
+<div id="w" role="img" aria-label="__LABEL__, __PCT__% built">
+  <div class="tag">__LABEL__</div><div class="pc">__PCT__% BUILT</div>
+  <svg viewBox="0 0 1000 240" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    <rect x="0" y="224" width="1000" height="16" fill="#0a1a33"/>
+    __PARTS__
+  </svg>
+  <div class="bar" id="bar"></div>
+</div>
+<script>setTimeout(()=>{document.getElementById('bar').style.width='__PCT__%'},60)</script>
+"""
+
+
+def structure_art_html(kind, progress, height=130, label=None):
+    parts = _ART.get(kind, _DC_PARTS)
+    progress = max(0.0, min(1.0, float(progress or 0)))
+    out, k = [], 0
+    for share, svg in parts:
+        if share <= progress + 1e-9:
+            out.append(f'<g class="p b" style="animation-delay:{0.15 + 0.22 * k:.2f}s">{svg}</g>')
+            k += 1
+        else:
+            out.append(f'<g class="p g">{svg}</g>')
+    return (ART_TEMPLATE.replace("__PARTS__", "".join(out)).replace("__H__", str(height))
+            .replace("__PCT__", f"{100 * progress:.0f}").replace("__LABEL__", label or STRUCT_LABEL.get(kind, "Structure")))
+
+
+def structure(kind, progress, height=130, cell=4, seed=7, label=None):  # noqa: F811  (replaces the pixel version)
+    components.html(structure_art_html(kind, progress, height, label), height=height + 4)

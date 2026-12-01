@@ -1,0 +1,9 @@
+site,county,latitude,longitude,power_available_mw,months_to_energize,water_acre_ft,fiber_km,land_cost_per_acre,flood_zone_pct,permit_months,tax_abatement
+Big Spring North (fictional),Howard,32.29,-101.47,300,30,900,4,5200,2,8,Yes
+Lamesa East (fictional),Dawson,32.74,-101.95,180,22,600,12,3100,0,6,Yes
+Andrews Flats (fictional),Andrews,32.32,-102.55,420,40,400,25,2600,1,10,No
+Snyder Ridge (fictional),Scurry,32.72,-100.92,240,26,1100,6,4800,8,7,Yes
+Seminole South (fictional),Gaines,32.68,-102.65,150,18,750,18,2900,0,5,No
+Post Junction (fictional),Garza,33.19,-101.38,260,34,500,9,3600,12,9,Yes
+Brownfield West (fictional),Terry,33.18,-102.27,200,24,850,14,3300,3,6,Yes
+Levelland Crossroads (fictional),Hockley,33.59,-102.38,320,28,650,7,4100,1,7,No

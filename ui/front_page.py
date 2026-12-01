@@ -104,6 +104,10 @@ def page(ctx):
                             f'<div class="fp-title">{_h(n)}</div><div class="fp-why">{_h(f)}</div></div></div>' for n, f, _ in reds),
                     unsafe_allow_html=True)
 
+    # program-management pulse: lookahead, cost, risks, handovers, safety
+    from ui import pm_pages as PMP
+    PMP.pulse(ctx)
+
     # decision queue: open issues, largest first
     prog = ctx.source_key
     D.sync(prog, findings(ctx))
